@@ -11,7 +11,6 @@ Complete guide for setting up and accessing Neo4j graph database.
 ```bash
 docker compose up -d neo4j
 ```
-
 ### Step 2: Access Neo4j Browser
 
 Open in your browser: **http://localhost:7474**
@@ -318,6 +317,10 @@ docker compose ps neo4j
 ```
 
 ### Wrong Password
+
+ Neo4j is running at: http://localhost:7474
+  - Username: neo4j
+  - Password: password123
 
 Default password is `password123`. If you changed it:
 

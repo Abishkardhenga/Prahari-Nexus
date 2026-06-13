@@ -1,7 +1,7 @@
 const express = require('express');
 const fs = require('fs').promises;
 const cors = require('cors');
-const gemini = require('./services/gemini');
+const ai = require('./services/ai');
 const neo4j = require('./services/neo4j');
 require('dotenv').config();
 
@@ -18,8 +18,8 @@ app.post('/api/complaints', async (req, res) => {
   try {
     const { title, description, district } = req.body;
 
-    // 1. Extract entities with Gemini (returns [] on failure)
-    const entities = await gemini.extractEntities(description);
+    // 1. Extract entities with AI (returns [] on failure)
+    const entities = await ai.extractEntities(description);
 
     // 2. Create complaint object
     const complaint = {
