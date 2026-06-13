@@ -32,7 +32,7 @@ export default function ComplaintForm({ onSuccess }: ComplaintFormProps) {
         body: JSON.stringify({ title, description, district })
       });
 
-      if (!response.ok) throw new Error('Failed to submit complaint');
+      if (!response.ok) throw new Error('Failed to submit report');
 
       setSuccess(true);
       setTitle('');
@@ -41,82 +41,98 @@ export default function ComplaintForm({ onSuccess }: ComplaintFormProps) {
 
       if (onSuccess) onSuccess();
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Something went wrong');
+      setError(err instanceof Error ? err.message : 'System error - Please try again');
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6 bg-white p-6 rounded-lg shadow-md">
-      {/* Title */}
+    <form onSubmit={handleSubmit} className="bg-white border-2 border-gray-200 p-6 space-y-6">
+      {/* Form Header */}
+      <div className="pb-4 border-b-2 border-gray-200">
+        <h2 className="text-lg font-bold text-[#1E3A5F] mb-1">Report Submission Form</h2>
+        <p className="text-xs text-gray-600">All fields marked with * are mandatory</p>
+      </div>
+
+      {/* Title Field */}
       <div>
-        <label className="block text-sm font-medium text-gray-700 mb-2">
-          Complaint Title
+        <label className="block text-sm font-bold text-gray-900 mb-2">
+          Incident Title *
         </label>
         <input
           type="text"
           value={title}
           onChange={(e) => setTitle(e.target.value)}
           required
-          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-          placeholder="Brief title of the complaint"
+          className="w-full px-4 py-2.5 border-2 border-gray-300 text-sm text-gray-900 focus:border-[#1E3A5F] focus:outline-none"
+          placeholder="Brief description of the incident"
         />
+        <p className="text-xs text-gray-600 mt-1">Provide a concise summary of the case</p>
       </div>
 
-      {/* Description */}
+      {/* Description Field */}
       <div>
-        <label className="block text-sm font-medium text-gray-700 mb-2">
-          Description
+        <label className="block text-sm font-bold text-gray-900 mb-2">
+          Detailed Description *
         </label>
         <textarea
           value={description}
           onChange={(e) => setDescription(e.target.value)}
           required
-          rows={5}
-          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-          placeholder="Provide detailed information including names, phone numbers, accounts..."
+          rows={8}
+          className="w-full px-4 py-2.5 border-2 border-gray-300 text-sm text-gray-900 leading-relaxed focus:border-[#1E3A5F] focus:outline-none font-mono"
+          placeholder="Include: Names, phone numbers, account numbers, locations, dates, and other relevant details..."
         />
+        <p className="text-xs text-gray-600 mt-1">
+          Be specific. Include all identifiable information (persons, phones, accounts, locations).
+          AI will automatically extract entities from this text.
+        </p>
       </div>
 
-      {/* District */}
+      {/* District Field */}
       <div>
-        <label className="block text-sm font-medium text-gray-700 mb-2">
-          District
+        <label className="block text-sm font-bold text-gray-900 mb-2">
+          District *
         </label>
         <select
           value={district}
           onChange={(e) => setDistrict(e.target.value)}
-          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+          className="w-full px-4 py-2.5 border-2 border-gray-300 text-sm font-semibold text-gray-900 bg-white focus:border-[#1E3A5F] focus:outline-none"
         >
           {NEPAL_DISTRICTS.map(d => (
             <option key={d} value={d}>{d}</option>
           ))}
         </select>
+        <p className="text-xs text-gray-600 mt-1">Select the district where the incident occurred</p>
       </div>
 
       {/* Error Message */}
       {error && (
-        <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg">
-          {error}
+        <div className="bg-red-50 border-2 border-red-200 px-4 py-3">
+          <p className="text-sm font-semibold text-red-900">⚠ {error}</p>
         </div>
       )}
 
       {/* Success Message */}
       {success && (
-        <div className="bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded-lg">
-          Complaint submitted successfully! AI is extracting entities...
+        <div className="bg-green-50 border-2 border-green-200 px-4 py-3">
+          <p className="text-sm font-semibold text-green-900">
+            ✓ Report submitted successfully. AI entity extraction in progress.
+          </p>
         </div>
       )}
 
       {/* Submit Button */}
-      <button
-        type="submit"
-        disabled={loading}
-        className="w-full bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 disabled:bg-gray-400 disabled:cursor-not-allowed font-medium"
-      >
-        {loading ? 'Submitting...' : 'Submit Complaint'}
-      </button>
+      <div className="pt-4 border-t-2 border-gray-200">
+        <button
+          type="submit"
+          disabled={loading}
+          className="w-full bg-[#1E3A5F] text-white px-6 py-3 text-sm font-bold uppercase border-2 border-[#1E3A5F] hover:bg-[#152B47] disabled:bg-gray-400 disabled:border-gray-400 disabled:cursor-not-allowed transition-colors"
+        >
+          {loading ? 'Submitting Report...' : 'Submit Official Report'}
+        </button>
+      </div>
     </form>
   );
 }
