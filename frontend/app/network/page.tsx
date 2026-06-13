@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import NetworkGraph from '@/components/NetworkGraph';
+import DashboardLayout from '@/components/DashboardLayout';
 
 interface SelectedNode {
   id: string;
@@ -10,13 +11,25 @@ interface SelectedNode {
   district: string;
 }
 
+interface NetworkStats {
+  totalCases: number;
+  connectedCases: number;
+  fraudNetworks: number;
+}
+
 export default function NetworkPage() {
   const router = useRouter();
   const [selectedNode, setSelectedNode] = useState<SelectedNode | null>(null);
   const [graphKey, setGraphKey] = useState(0);
+  const [stats, setStats] = useState<NetworkStats>({
+    totalCases: 0,
+    connectedCases: 0,
+    fraudNetworks: 0,
+  });
 
   const handleNodeClick = (node: any) => {
     setSelectedNode(node as SelectedNode);
+    router.push(`/complaint/${node.id}`);
   };
 
   const handleRefresh = () => {
@@ -31,112 +44,145 @@ export default function NetworkPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50">
-      <main className="max-w-[1600px] mx-auto px-6 py-8">
+    <DashboardLayout>
+      <div className="max-w-full">
         {/* Page Header */}
-        <div className="mb-6 flex justify-between items-center">
-          <div>
-            <h1 className="text-2xl font-semibold text-slate-900">Intelligence Graph</h1>
-            <p className="text-slate-600 text-sm mt-1">Visual network analysis of fraud connections</p>
-          </div>
-          <button
-            onClick={handleRefresh}
-            className="px-4 py-2 bg-slate-900 text-white hover:bg-slate-800 transition-colors flex items-center gap-2"
-          >
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-            </svg>
-            Refresh
-          </button>
+        <div className="mb-4">
+          <h1 className="text-2xl font-semibold text-slate-900">Network Graph</h1>
+          <p className="text-slate-600 text-sm mt-1">Visual network analysis of fraud connections</p>
         </div>
-        <div className="grid grid-cols-1 xl:grid-cols-4 gap-6">
-          {/* Graph Section */}
-          <div className="xl:col-span-3">
+
+        {/* Intelligence Graph Card */}
+        <div className="bg-white border-2 border-slate-300 mb-6">
+          {/* Compact toolbar navbar */}
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 px-4 py-2.5 border-b border-slate-200 bg-slate-50">
+            {/* Stats */}
+            <div className="flex items-center gap-3 text-xs">
+              <span className="text-slate-500">
+                Total <strong className="text-slate-900 ml-1">{stats.totalCases}</strong>
+              </span>
+              <span className="text-slate-300">|</span>
+              <span className="text-slate-500">
+                Connected <strong className="text-orange-500 ml-1">{stats.connectedCases}</strong>
+              </span>
+              <span className="text-slate-300">|</span>
+              <span className="text-slate-500">
+                Networks <strong className="text-red-500 ml-1">{stats.fraudNetworks}+</strong>
+              </span>
+            </div>
+
+            <div className="hidden sm:block w-px h-4 bg-slate-300" />
+
+            {/* Priority legend */}
+            <div className="flex items-center gap-3 text-xs">
+              <span className="text-slate-500 font-medium">Priority:</span>
+              <span className="flex items-center gap-1">
+                <span className="w-2.5 h-2.5 bg-red-500 inline-block" />
+                <span className="text-slate-600">High 5+</span>
+              </span>
+              <span className="flex items-center gap-1">
+                <span className="w-2.5 h-2.5 bg-orange-400 inline-block" />
+                <span className="text-slate-600">Med 3-4</span>
+              </span>
+              <span className="flex items-center gap-1">
+                <span className="w-2.5 h-2.5 bg-blue-500 inline-block" />
+                <span className="text-slate-600">Low 1-2</span>
+              </span>
+            </div>
+
+            {/* Refresh — pushed to right */}
+            <button
+              onClick={handleRefresh}
+              className="ml-auto px-2.5 py-1 bg-slate-900 text-white hover:bg-slate-800 transition-colors flex items-center gap-1.5 text-xs"
+            >
+              <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              Refresh
+            </button>
+          </div>
+
+          <div className="p-4">
             <NetworkGraph
               key={graphKey}
-              width={typeof window !== 'undefined' ? Math.min(window.innerWidth - 450, 1200) : 1000}
+              width={typeof window !== 'undefined' ? Math.min(window.innerWidth - 320, 1600) : 1000}
               height={700}
               onNodeClick={handleNodeClick}
+              onDataLoaded={setStats}
             />
           </div>
+        </div>
 
-          {/* Sidebar */}
-          <div className="xl:col-span-1 space-y-6">
-            {/* Selected Node Details */}
-            <div className="bg-white border border-slate-200 p-6">
-              <h3 className="text-sm font-semibold text-slate-900 mb-4">
-                {selectedNode ? 'Case Details' : 'Select a Case'}
-              </h3>
-
-              {selectedNode ? (
-                <div className="space-y-4">
-                  <div>
-                    <p className="text-xs text-slate-500 mb-1">Case ID</p>
-                    <p className="text-sm font-mono text-slate-900 bg-slate-50 border border-slate-200 px-2 py-1">
-                      {selectedNode.id}
-                    </p>
-                  </div>
-
-                  <div>
-                    <p className="text-xs text-slate-500 mb-1">Title</p>
-                    <p className="text-sm text-slate-900 font-medium">{selectedNode.label}</p>
-                  </div>
-
-                  <div>
-                    <p className="text-xs text-slate-500 mb-1">District</p>
-                    <span className="inline-flex items-center gap-1 text-sm text-slate-900">
-                      <svg className="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                      </svg>
-                      {selectedNode.district}
-                    </span>
-                  </div>
-
-                  <div className="pt-4 border-t border-slate-200 space-y-2">
-                    <button
-                      onClick={handleViewComplaint}
-                      className="w-full px-4 py-2 bg-slate-900 text-white hover:bg-slate-800 transition-colors text-sm font-medium"
-                    >
-                      View Full Details
-                    </button>
-                    <button
-                      onClick={() => setSelectedNode(null)}
-                      className="w-full px-4 py-2 bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors text-sm"
-                    >
-                      Clear Selection
-                    </button>
-                  </div>
-                </div>
-              ) : (
-                <div className="text-center py-8">
-                  <svg className="w-12 h-12 text-slate-400 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122" />
+        {/* Selected Case Details */}
+        {selectedNode && (
+          <div className="mt-6 bg-white border-2 border-blue-500 p-6">
+            <div className="flex items-start justify-between mb-4">
+              <div className="flex items-center gap-3">
+                <div className="w-12 h-12 bg-blue-600 flex items-center justify-center text-white font-bold text-xl">
+                  <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                   </svg>
-                  <p className="text-sm text-slate-600">
-                    Click on a case in the graph
-                  </p>
                 </div>
-              )}
+                <div>
+                  <h3 className="text-xl font-bold text-slate-900">Selected Case</h3>
+                  <p className="text-sm text-slate-600">Click "View Full Details" to see complete information</p>
+                </div>
+              </div>
+              <button
+                onClick={() => setSelectedNode(null)}
+                className="text-slate-400 hover:text-slate-600"
+              >
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
             </div>
 
-            {/* Priority Cases */}
-            <div className="bg-amber-50 border border-amber-200 p-6">
-              <h3 className="text-sm font-semibold text-amber-900 mb-3 flex items-center gap-2">
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+            <div className="grid md:grid-cols-3 gap-6">
+              <div>
+                <p className="text-xs text-slate-500 uppercase font-semibold mb-2">Case ID</p>
+                <p className="text-sm font-mono bg-slate-100 px-3 py-2 border border-slate-300">
+                  {selectedNode.id}
+                </p>
+              </div>
+
+              <div>
+                <p className="text-xs text-slate-500 uppercase font-semibold mb-2">Case Title</p>
+                <p className="text-base font-semibold text-slate-900">{selectedNode.label}</p>
+              </div>
+
+              <div>
+                <p className="text-xs text-slate-500 uppercase font-semibold mb-2">District</p>
+                <span className="inline-flex items-center gap-2 text-base font-medium text-slate-900">
+                  <svg className="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  </svg>
+                  {selectedNode.district}
+                </span>
+              </div>
+            </div>
+
+            <div className="mt-6 flex gap-4">
+              <button
+                onClick={handleViewComplaint}
+                className="flex-1 px-6 py-3 bg-blue-600 text-white hover:bg-blue-700 transition-colors text-base font-semibold flex items-center justify-center gap-2"
+              >
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                 </svg>
-                Detection Alert
-              </h3>
-              <p className="text-sm text-amber-800 mb-2">
-                <strong>Red nodes</strong> indicate cases with 5+ connections.
-              </p>
-              <p className="text-xs text-amber-700">
-                These are potential fraud rings requiring immediate investigation.
-              </p>
+                View Full Details
+              </button>
+              <button
+                onClick={() => setSelectedNode(null)}
+                className="px-6 py-3 bg-slate-200 text-slate-700 hover:bg-slate-300 transition-colors text-base font-semibold"
+              >
+                Clear Selection
+              </button>
             </div>
           </div>
-        </div>
-      </main>
-    </div>
+        )}
+      </div>
+    </DashboardLayout>
   );
 }
