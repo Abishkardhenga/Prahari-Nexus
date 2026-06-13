@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { useRouter } from 'next/navigation';
 import StatsBar from '@/components/StatsBar';
 import ComplaintCard from '@/components/ComplaintCard';
 
@@ -20,6 +21,7 @@ interface Complaint {
 }
 
 export default function DashboardPage() {
+  const router = useRouter();
   const [complaints, setComplaints] = useState<Complaint[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -54,7 +56,7 @@ export default function DashboardPage() {
   };
 
   const handleComplaintClick = (complaint: Complaint) => {
-    console.log('Viewing case:', complaint.id);
+    router.push(`/complaint/${complaint.id}`);
   };
 
   // Filter complaints

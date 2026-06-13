@@ -26,8 +26,7 @@ export default function NetworkPage() {
 
   const handleViewComplaint = () => {
     if (selectedNode) {
-      // TODO: Navigate to complaint detail page or open modal
-      router.push(`/dashboard`);
+      router.push(`/complaint/${selectedNode.id}`);
     }
   };
 

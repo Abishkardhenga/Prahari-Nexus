@@ -62,6 +62,23 @@ app.get('/api/complaints', async (req, res) => {
   }
 });
 
+// GET /api/complaints/:id - Get single complaint by ID
+app.get('/api/complaints/:id', async (req, res) => {
+  try {
+    const { id } = req.params;
+    const data = JSON.parse(await fs.readFile('data/complaints.json', 'utf8'));
+    const complaint = data.complaints.find(c => c.id === id);
+
+    if (!complaint) {
+      return res.status(404).json({ error: 'Complaint not found' });
+    }
+
+    res.json(complaint);
+  } catch (error) {
+    res.status(500).json({ error: 'Failed to fetch complaint' });
+  }
+});
+
 // GET /api/network - Get graph
 app.get('/api/network', async (req, res) => {
   try {
