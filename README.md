@@ -55,10 +55,12 @@ PrahariNexus/
 
 ## Quick Start
 
+> 🐳 **Docker Setup**: For complete Docker deployment guide, see [DOCKER.md](./DOCKER.md)
+
 ### Prerequisites
 
 - Node.js 18+ and npm
-- Docker (for Neo4j)
+- Docker Desktop (for Neo4j and optional full containerization)
 - Google Gemini API key
 
 ### 1. Clone and Install
