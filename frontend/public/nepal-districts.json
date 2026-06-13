@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Kathmandu", "province": "Bagmati" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [85.25, 27.65], [85.45, 27.65], [85.45, 27.75], [85.25, 27.75], [85.25, 27.65]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Lalitpur", "province": "Bagmati" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [85.25, 27.55], [85.45, 27.55], [85.45, 27.65], [85.25, 27.65], [85.25, 27.55]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Bhaktapur", "province": "Bagmati" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [85.35, 27.60], [85.50, 27.60], [85.50, 27.70], [85.35, 27.70], [85.35, 27.60]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Pokhara", "province": "Gandaki" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [83.85, 28.15], [84.15, 28.15], [84.15, 28.30], [83.85, 28.30], [83.85, 28.15]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Chitwan", "province": "Bagmati" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [84.20, 27.50], [84.60, 27.50], [84.60, 27.80], [84.20, 27.80], [84.20, 27.50]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kaski", "province": "Gandaki" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [83.75, 28.05], [84.25, 28.05], [84.25, 28.40], [83.75, 28.40], [83.75, 28.05]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Rupandehi", "province": "Lumbini" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [83.35, 27.40], [83.60, 27.40], [83.60, 27.65], [83.35, 27.65], [83.35, 27.40]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Morang", "province": "Koshi" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [87.35, 26.45], [87.70, 26.45], [87.70, 26.75], [87.35, 26.75], [87.35, 26.45]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Jhapa", "province": "Koshi" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [87.65, 26.35], [88.10, 26.35], [88.10, 26.70], [87.65, 26.70], [87.65, 26.35]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Sindhupalchok", "province": "Bagmati" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [85.50, 27.75], [86.05, 27.75], [86.05, 28.20], [85.50, 28.20], [85.50, 27.75]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Solukhumbu", "province": "Koshi" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [86.50, 27.50], [86.95, 27.50], [86.95, 27.95], [86.50, 27.95], [86.50, 27.50]
+        ]]
+      }
+    }
+  ]
+}
