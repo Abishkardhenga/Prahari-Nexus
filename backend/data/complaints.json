@@ -2,14 +2,14 @@
   "complaints": [
     {
       "id": "c1718264400001",
-      "title": "Fraudulent Bank Transfer",
-      "description": "Someone named Ramesh Kumar called from +977-9841234567 claiming to be from Nepal Bank. He asked for my account details and later transferred Rs 50,000 from my account 9876543210 to account 1234567890.",
+      "title": "Bank Account Phishing via SMS",
+      "description": "Received SMS from +977-9841234567 claiming to be Nabil Bank. Person named Rajesh Thapa called asking for OTP. Lost Rs 85,000 from account 01-12-345678-9001 to fraudulent account 11-22-334455-6677.",
       "district": "Kathmandu",
-      "createdAt": "2024-06-10T05:30:00.000Z",
+      "createdAt": "2024-06-01T10:30:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
-          "value": "Ramesh Kumar"
+          "value": "Rajesh Thapa"
         },
         {
           "type": "phone",
@@ -17,267 +17,121 @@
         },
         {
           "type": "account",
-          "value": "9876543210"
+          "value": "01-12-345678-9001"
         },
         {
           "type": "account",
-          "value": "1234567890"
+          "value": "11-22-334455-6677"
         },
         {
           "type": "bank",
-          "value": "Nepal Bank"
+          "value": "Nabil Bank"
         }
       ],
       "needsManualReview": false
     },
     {
       "id": "c1718264400002",
-      "title": "Investment Scam Alert",
-      "description": "Received WhatsApp message from +977-9841234567 from Ramesh Kumar offering double returns in 30 days. Asked to transfer to account 1234567890. Looks suspicious.",
-      "district": "Pokhara",
-      "createdAt": "2024-06-11T06:45:00.000Z",
+      "title": "Credit Card Fraud Alert",
+      "description": "Someone from Nabil Bank called me, person named Rajesh Thapa (+977-9841234567) asked to verify my credit card details. Unauthorized transactions of Rs 45,000 appeared on my statement.",
+      "district": "Lalitpur",
+      "createdAt": "2024-06-02T14:20:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
-          "value": "Ramesh Kumar"
+          "value": "Rajesh Thapa"
         },
         {
           "type": "phone",
           "value": "+977-9841234567"
-        },
-        {
-          "type": "account",
-          "value": "1234567890"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400008",
-      "title": "Cryptocurrency Scam",
-      "description": "Person named Ramesh Kumar contacted through Telegram offering crypto investment. Same phone +977-9841234567 and account 1234567890 as my previous complaint.",
-      "district": "Pokhara",
-      "createdAt": "2024-06-13T12:00:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Ramesh Kumar"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9841234567"
-        },
-        {
-          "type": "account",
-          "value": "1234567890"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400009",
-      "title": "Forex Trading Scam",
-      "description": "Received call from Ramesh Kumar (+977-9841234567) about forex investment. He mentioned his business partner Binod Thapa handles deposits at account 1234567890. Also gave alternate contact +977-9856789012.",
-      "district": "Kathmandu",
-      "createdAt": "2024-06-13T14:30:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Ramesh Kumar"
-        },
-        {
-          "type": "person",
-          "value": "Binod Thapa"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9841234567"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9856789012"
-        },
-        {
-          "type": "account",
-          "value": "1234567890"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400010",
-      "title": "Gold Investment Fraud",
-      "description": "Person named Binod Thapa called from +977-9856789012 offering gold investment scheme. Payment to be made to account 9988776655 at Nepal Investment Bank. Later discovered he works with Ramesh Kumar.",
-      "district": "Bhaktapur",
-      "createdAt": "2024-06-13T16:00:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Binod Thapa"
-        },
-        {
-          "type": "person",
-          "value": "Ramesh Kumar"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9856789012"
-        },
-        {
-          "type": "account",
-          "value": "9988776655"
         },
         {
           "type": "bank",
-          "value": "Nepal Investment Bank"
+          "value": "Nabil Bank"
         }
       ],
       "needsManualReview": false
     },
     {
       "id": "c1718264400003",
-      "title": "Fake Lottery Scam",
-      "description": "Got call from Sita Sharma at +977-9823456789 saying I won 1 lakh rupees. She asked me to deposit Rs 5000 processing fee to account 5555666677 at Himalayan Bank.",
-      "district": "Lalitpur",
-      "createdAt": "2024-06-11T08:00:00.000Z",
+      "title": "OTP Scam - Nabil Bank",
+      "description": "Got call from +977-9841234567 saying my account was blocked. They transferred Rs 120,000 to account 11-22-334455-6677. The caller knew my account details.",
+      "district": "Bhaktapur",
+      "createdAt": "2024-06-03T09:15:00.000Z",
       "extractedEntities": [
         {
-          "type": "person",
-          "value": "Sita Sharma"
-        },
-        {
           "type": "phone",
-          "value": "+977-9823456789"
+          "value": "+977-9841234567"
         },
         {
           "type": "account",
-          "value": "5555666677"
+          "value": "11-22-334455-6677"
         },
         {
           "type": "bank",
-          "value": "Himalayan Bank"
+          "value": "Nabil Bank"
         }
       ],
       "needsManualReview": false
     },
     {
       "id": "c1718264400004",
-      "title": "Online Shopping Fraud",
-      "description": "Ordered laptop from Facebook seller Sita Sharma. Paid to account 5555666677 but received broken phone. Her number +977-9823456789 is now unreachable.",
-      "district": "Kathmandu",
-      "createdAt": "2024-06-12T09:30:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Sita Sharma"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9823456789"
-        },
-        {
-          "type": "account",
-          "value": "5555666677"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400011",
-      "title": "Fake Electronics Store",
-      "description": "Bought iPhone from online store \"TechDeals Nepal\". Seller Sita Sharma (+977-9823456789) asked payment to account 5555666677. Product never arrived. Website mentions contact person Maya Gurung at +977-9834567890.",
+      "title": "Facebook Account Hacking and Extortion",
+      "description": "My Facebook account was hacked. Someone named Sita Sharma contacted my friends from my account asking for money. The hacker used phone +977-9823456789 and asked for payments to eSewa account 9823456789.",
       "district": "Pokhara",
-      "createdAt": "2024-06-13T18:00:00.000Z",
+      "createdAt": "2024-06-04T16:45:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
           "value": "Sita Sharma"
         },
         {
-          "type": "person",
-          "value": "Maya Gurung"
-        },
-        {
           "type": "phone",
           "value": "+977-9823456789"
         },
         {
-          "type": "phone",
-          "value": "+977-9834567890"
-        },
-        {
           "type": "account",
-          "value": "5555666677"
+          "value": "9823456789"
         },
         {
           "type": "organization",
-          "value": "TechDeals Nepal"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400012",
-      "title": "Counterfeit Fashion Items",
-      "description": "Maya Gurung selling fake designer bags on Instagram. Contact +977-9834567890, payment to Himalayan Bank account 5555666677. Same account used by Sita Sharma in other scams.",
-      "district": "Lalitpur",
-      "createdAt": "2024-06-13T19:30:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Maya Gurung"
-        },
-        {
-          "type": "person",
-          "value": "Sita Sharma"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9834567890"
-        },
-        {
-          "type": "account",
-          "value": "5555666677"
-        },
-        {
-          "type": "bank",
-          "value": "Himalayan Bank"
+          "value": "eSewa"
         }
       ],
       "needsManualReview": false
     },
     {
       "id": "c1718264400005",
-      "title": "Job Scam Warning",
-      "description": "Person named Hari Prasad contacted via +977-9812345678 offering high-paying job abroad. Asked for Rs 50,000 to account 7777888899 at Nepal Bank as processing fee.",
-      "district": "Chitwan",
-      "createdAt": "2024-06-12T11:00:00.000Z",
+      "title": "Instagram Scam - Fake Product Sale",
+      "description": "Contacted Sita Sharma on Instagram for iPhone. Paid Rs 65,000 to eSewa 9823456789 but never received product. Phone +977-9823456789 is now switched off.",
+      "district": "Kathmandu",
+      "createdAt": "2024-06-05T11:30:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
-          "value": "Hari Prasad"
+          "value": "Sita Sharma"
         },
         {
           "type": "phone",
-          "value": "+977-9812345678"
+          "value": "+977-9823456789"
         },
         {
           "type": "account",
-          "value": "7777888899"
+          "value": "9823456789"
         },
         {
-          "type": "bank",
-          "value": "Nepal Bank"
+          "type": "organization",
+          "value": "eSewa"
         }
       ],
       "needsManualReview": false
     },
     {
       "id": "c1718264400006",
-      "title": "Fake Insurance Scheme",
-      "description": "Got email from someone claiming to be from Global Insurance Ltd. Contact person Hari Prasad (+977-9812345678) asked to pay premium to account 7777888899.",
-      "district": "Bhaktapur",
-      "createdAt": "2024-06-13T07:15:00.000Z",
+      "title": "Gulf Job Scam - Fake Employment",
+      "description": "Mr. Hari Prasad (+977-9812345678) from Global Manpower Services promised Dubai job. Paid Rs 150,000 to Himalayan Bank account 33-44-556677-8899. No visa received, office is now closed.",
+      "district": "Chitwan",
+      "createdAt": "2024-06-06T08:00:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
@@ -289,41 +143,11 @@
         },
         {
           "type": "account",
-          "value": "7777888899"
+          "value": "33-44-556677-8899"
         },
         {
-          "type": "organization",
-          "value": "Global Insurance Ltd"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400013",
-      "title": "Foreign Employment Fraud",
-      "description": "Hari Prasad (+977-9812345678) from \"Global Manpower Services\" promised job in Dubai. Payment Rs 75,000 to account 7777888899. Also mentioned agent Deepak Rai (+977-9845678901) for visa processing.",
-      "district": "Jhapa",
-      "createdAt": "2024-06-13T20:00:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Hari Prasad"
-        },
-        {
-          "type": "person",
-          "value": "Deepak Rai"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9812345678"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9845678901"
-        },
-        {
-          "type": "account",
-          "value": "7777888899"
+          "type": "bank",
+          "value": "Himalayan Bank"
         },
         {
           "type": "organization",
@@ -337,31 +161,27 @@
       "needsManualReview": false
     },
     {
-      "id": "c1718264400014",
-      "title": "Visa Processing Scam",
-      "description": "Deepak Rai contacted via +977-9845678901 for Qatar work visa. Asked Rs 100,000 to account 3333444455 at Nabil Bank. Claims to work with Hari Prasad from Global Manpower Services.",
-      "district": "Morang",
-      "createdAt": "2024-06-13T21:30:00.000Z",
+      "id": "c1718264400007",
+      "title": "Korea Job Fraud - Document Fee Scam",
+      "description": "Hari Prasad from Global Manpower Services took Rs 200,000 for Korea factory job. Paid to account 33-44-556677-8899 at Himalayan Bank. Contact +977-9812345678 unreachable after 3 months.",
+      "district": "Dharan",
+      "createdAt": "2024-06-07T13:45:00.000Z",
       "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Deepak Rai"
-        },
         {
           "type": "person",
           "value": "Hari Prasad"
         },
         {
           "type": "phone",
-          "value": "+977-9845678901"
+          "value": "+977-9812345678"
         },
         {
           "type": "account",
-          "value": "3333444455"
+          "value": "33-44-556677-8899"
         },
         {
           "type": "bank",
-          "value": "Nabil Bank"
+          "value": "Himalayan Bank"
         },
         {
           "type": "organization",
@@ -369,60 +189,414 @@
         },
         {
           "type": "location",
-          "value": "Qatar"
+          "value": "Korea"
         }
       ],
       "needsManualReview": false
     },
     {
-      "id": "c1718264400007",
-      "title": "Credit Card Fraud",
-      "description": "Unknown person called claiming credit card blocked. Asked for OTP and later found unauthorized transactions. No specific names or numbers provided.",
-      "district": "Kathmandu",
-      "createdAt": "2024-06-13T10:00:00.000Z",
-      "extractedEntities": [],
-      "needsManualReview": true
-    },
-    {
-      "id": "c1718264400015",
-      "title": "Property Rental Scam",
-      "description": "Landlord Prakash Shrestha (+977-9867890123) took 6 months advance rent of Rs 120,000 for apartment in Thamel. Payment made to account 2222333344 at Kumari Bank. Apartment was already rented to someone else.",
-      "district": "Kathmandu",
-      "createdAt": "2024-06-12T08:00:00.000Z",
+      "id": "c1718264400008",
+      "title": "Malaysia Employment Scam",
+      "description": "Saw ad for Malaysia job from Global Manpower Services. Person named Hari Prasad collected Rs 175,000 processing fee to Himalayan Bank account 33-44-556677-8899. Fake documents provided.",
+      "district": "Hetauda",
+      "createdAt": "2024-06-08T10:20:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
-          "value": "Prakash Shrestha"
+          "value": "Hari Prasad"
         },
         {
           "type": "phone",
-          "value": "+977-9867890123"
+          "value": "+977-9812345678"
         },
         {
           "type": "account",
-          "value": "2222333344"
+          "value": "33-44-556677-8899"
         },
         {
           "type": "bank",
-          "value": "Kumari Bank"
+          "value": "Himalayan Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Global Manpower Services"
         },
         {
           "type": "location",
-          "value": "Thamel"
+          "value": "Malaysia"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400009",
+      "title": "Work from Home Scam - Registration Fee",
+      "description": "Advertisement for online data entry job by Digital Ventures Nepal. Manager Ramesh Kumar (+977-9801234567) asked Rs 15,000 registration fee to Khalti account 9801234567. No work assigned after payment.",
+      "district": "Kathmandu",
+      "createdAt": "2024-06-09T15:30:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Ramesh Kumar"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9801234567"
+        },
+        {
+          "type": "account",
+          "value": "9801234567"
+        },
+        {
+          "type": "organization",
+          "value": "Digital Ventures Nepal"
+        },
+        {
+          "type": "organization",
+          "value": "Khalti"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400010",
+      "title": "Fake Freelancing Platform - Training Fee Scam",
+      "description": "Digital Ventures Nepal offered freelancing training. Ramesh Kumar demanded Rs 25,000 for course. Paid via Khalti 9801234567. Platform website disappeared after 2 weeks.",
+      "district": "Lalitpur",
+      "createdAt": "2024-06-10T09:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Ramesh Kumar"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9801234567"
+        },
+        {
+          "type": "account",
+          "value": "9801234567"
+        },
+        {
+          "type": "organization",
+          "value": "Digital Ventures Nepal"
+        },
+        {
+          "type": "organization",
+          "value": "Khalti"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400011",
+      "title": "Cryptocurrency Investment Scam",
+      "description": "Binod Sharma (+977-9845678901) from Crypto Trade Nepal promised 300% returns in 3 months. Invested Rs 500,000 to NIC Asia Bank account 22-33-445566-7788. Website now shows maintenance mode.",
+      "district": "Kathmandu",
+      "createdAt": "2024-06-11T11:15:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Binod Sharma"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9845678901"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Crypto Trade Nepal"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400012",
+      "title": "Binary Trading Fraud",
+      "description": "Crypto Trade Nepal representative Binod Sharma convinced me to invest in binary options. Deposited Rs 350,000 to account 22-33-445566-7788 NIC Asia. Cannot withdraw profits, support number +977-9845678901 not responding.",
+      "district": "Pokhara",
+      "createdAt": "2024-06-12T14:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Binod Sharma"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9845678901"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Crypto Trade Nepal"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400013",
+      "title": "Forex Trading Scam",
+      "description": "Invested Rs 400,000 in forex trading through Crypto Trade Nepal. Contact person Binod Sharma (+977-9845678901) promised guaranteed returns. Money sent to NIC Asia account 22-33-445566-7788. All communication stopped.",
+      "district": "Butwal",
+      "createdAt": "2024-06-13T10:30:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Binod Sharma"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9845678901"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Crypto Trade Nepal"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400014",
+      "title": "Fake Online Store - Electronics Scam",
+      "description": "Ordered MacBook Pro from TechDeals Nepal website. Paid Rs 180,000 to Priya Gurung via eSewa 9867543210. Received fake product. Contact +977-9867543210 blocked me.",
+      "district": "Kathmandu",
+      "createdAt": "2024-06-14T12:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Priya Gurung"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9867543210"
+        },
+        {
+          "type": "account",
+          "value": "9867543210"
+        },
+        {
+          "type": "organization",
+          "value": "TechDeals Nepal"
+        },
+        {
+          "type": "organization",
+          "value": "eSewa"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400015",
+      "title": "Mobile Phone Scam - TechDeals",
+      "description": "TechDeals Nepal advertised iPhone 15 Pro for Rs 95,000. Priya Gurung confirmed order. Paid via eSewa to 9867543210. Received empty box. Website now offline.",
+      "district": "Lalitpur",
+      "createdAt": "2024-06-15T16:20:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Priya Gurung"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9867543210"
+        },
+        {
+          "type": "account",
+          "value": "9867543210"
+        },
+        {
+          "type": "organization",
+          "value": "TechDeals Nepal"
+        },
+        {
+          "type": "organization",
+          "value": "eSewa"
         }
       ],
       "needsManualReview": false
     },
     {
       "id": "c1718264400016",
-      "title": "Medical Treatment Fraud",
-      "description": "Dr. Suresh Ghimire claiming to be from Ayurvedic Healing Center (+977-9878901234) sold fake cancer medicine for Rs 200,000. Payment to account 6666777788 at Global IME Bank. Medicine was just herbal tea.",
-      "district": "Chitwan",
-      "createdAt": "2024-06-11T14:00:00.000Z",
+      "title": "Gaming Console Fraud",
+      "description": "Purchased PS5 from TechDeals Nepal for Rs 75,000. Payment made to Priya Gurung eSewa 9867543210. Tracking number was fake. No delivery after 2 months. Phone +977-9867543210 disconnected.",
+      "district": "Bhaktapur",
+      "createdAt": "2024-06-16T11:45:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
-          "value": "Suresh Ghimire"
+          "value": "Priya Gurung"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9867543210"
+        },
+        {
+          "type": "account",
+          "value": "9867543210"
+        },
+        {
+          "type": "organization",
+          "value": "TechDeals Nepal"
+        },
+        {
+          "type": "organization",
+          "value": "eSewa"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400017",
+      "title": "Lottery Scam Call",
+      "description": "Received call claiming I won Rs 10 lakh lottery. Asked to pay Rs 50,000 as processing fee. Suspicious call from unknown number.",
+      "district": "Janakpur",
+      "createdAt": "2024-06-17T09:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400018",
+      "title": "Rental Property Advance Scam",
+      "description": "Saw apartment listing online. Owner asked for 6 months advance rent of Rs 180,000. After payment, found out property was not for rent. Owner details were fake.",
+      "district": "Pokhara",
+      "createdAt": "2024-06-18T14:15:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400019",
+      "title": "Medical Emergency Scam",
+      "description": "Got WhatsApp message from unknown person claiming to be distant relative. Asked for Rs 85,000 for emergency surgery. Sent money but later found out it was fake.",
+      "district": "Biratnagar",
+      "createdAt": "2024-06-19T10:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400020",
+      "title": "Fake Insurance Agent",
+      "description": "Person came to house claiming to be from insurance company. Collected premium of Rs 45,000 but never provided policy documents. Cannot trace the person.",
+      "district": "Dhangadhi",
+      "createdAt": "2024-06-20T13:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400021",
+      "title": "Quick Loan Scam - Processing Fee Fraud",
+      "description": "EasyLoan Finance representative Kumar Thapa (+977-9856789012) approved Rs 5 lakh loan. Asked Rs 50,000 processing fee to Standard Chartered account 44-55-667788-9900. Never received loan amount.",
+      "district": "Kathmandu",
+      "createdAt": "2024-06-21T11:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Kumar Thapa"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9856789012"
+        },
+        {
+          "type": "account",
+          "value": "44-55-667788-9900"
+        },
+        {
+          "type": "bank",
+          "value": "Standard Chartered"
+        },
+        {
+          "type": "organization",
+          "value": "EasyLoan Finance"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400022",
+      "title": "Personal Loan Fraud - Insurance Fee",
+      "description": "Kumar Thapa from EasyLoan Finance said loan approved. Demanded Rs 35,000 insurance fee to account 44-55-667788-9900. Paid but loan never disbursed. Phone +977-9856789012 now says wrong number.",
+      "district": "Lalitpur",
+      "createdAt": "2024-06-22T15:45:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Kumar Thapa"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9856789012"
+        },
+        {
+          "type": "account",
+          "value": "44-55-667788-9900"
+        },
+        {
+          "type": "organization",
+          "value": "EasyLoan Finance"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400023",
+      "title": "SIM Swap Fraud",
+      "description": "My mobile number was ported without my knowledge. Bank account linked to number was emptied. Lost Rs 250,000. Suspect insider involvement at telecom company.",
+      "district": "Kathmandu",
+      "createdAt": "2024-06-23T08:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400024",
+      "title": "Email Phishing - Company Impersonation",
+      "description": "Received email appearing to be from my company CEO asking to transfer funds urgently. Email looked legitimate with company logo. Transferred Rs 350,000 before realizing it was fake.",
+      "district": "Kathmandu",
+      "createdAt": "2024-06-24T10:15:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400025",
+      "title": "Online Gaming Account Theft",
+      "description": "My Steam gaming account worth Rs 150,000 was stolen. Hacker changed email and sold all items. Suspect phishing link in game chat.",
+      "district": "Pokhara",
+      "createdAt": "2024-06-25T12:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400026",
+      "title": "Foreign University Admission Scam",
+      "description": "Study Abroad Consultancy by Deepak Rijal (+977-9878901234) promised UK university admission. Paid Rs 450,000 to Mega Bank account 55-66-778899-0011. Got fake admission letter. Office closed permanently.",
+      "district": "Kathmandu",
+      "createdAt": "2024-06-26T09:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Deepak Rijal"
         },
         {
           "type": "phone",
@@ -430,67 +604,45 @@
         },
         {
           "type": "account",
-          "value": "6666777788"
+          "value": "55-66-778899-0011"
         },
         {
           "type": "bank",
-          "value": "Global IME Bank"
+          "value": "Mega Bank"
         },
         {
           "type": "organization",
-          "value": "Ayurvedic Healing Center"
+          "value": "Study Abroad Consultancy"
+        },
+        {
+          "type": "location",
+          "value": "UK"
         }
       ],
       "needsManualReview": false
     },
     {
-      "id": "c1718264400017",
-      "title": "Vehicle Purchase Scam",
-      "description": "Bought motorcycle from seller Rajesh Tamang through Hamrobazar. Paid Rs 80,000 to account 4444555566 at Sanima Bank via +977-9889012345. Vehicle had fake documents and was stolen.",
-      "district": "Lalitpur",
-      "createdAt": "2024-06-10T16:30:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Rajesh Tamang"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9889012345"
-        },
-        {
-          "type": "account",
-          "value": "4444555566"
-        },
-        {
-          "type": "bank",
-          "value": "Sanima Bank"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400018",
-      "title": "Education Consultancy Fraud",
-      "description": "Anita Karki from \"Study Abroad Consultancy\" (+977-9890123456) promised admission to Australian university. Paid Rs 150,000 to account 8888999900 at Siddhartha Bank. No admission letter received, office now closed.",
+      "id": "c1718264400027",
+      "title": "Australia Student Visa Fraud",
+      "description": "Deepak Rijal from Study Abroad Consultancy took Rs 550,000 for Australia admission and visa. Money sent to Mega Bank 55-66-778899-0011. Visa rejected, money not refunded. Contact +977-9878901234 blocked.",
       "district": "Pokhara",
-      "createdAt": "2024-06-12T10:15:00.000Z",
+      "createdAt": "2024-06-27T14:30:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
-          "value": "Anita Karki"
+          "value": "Deepak Rijal"
         },
         {
           "type": "phone",
-          "value": "+977-9890123456"
+          "value": "+977-9878901234"
         },
         {
           "type": "account",
-          "value": "8888999900"
+          "value": "55-66-778899-0011"
         },
         {
           "type": "bank",
-          "value": "Siddhartha Bank"
+          "value": "Mega Bank"
         },
         {
           "type": "organization",
@@ -504,626 +656,53 @@
       "needsManualReview": false
     },
     {
-      "id": "c1718264400019",
-      "title": "Agricultural Equipment Fraud",
-      "description": "Krishna Adhikari selling tractor through local advertisement. Contact +977-9801234567, paid Rs 300,000 to account 1111222233 at Agricultural Development Bank. Tractor was non-functional with major engine damage.",
-      "district": "Rupandehi",
-      "createdAt": "2024-06-11T09:45:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Krishna Adhikari"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9801234567"
-        },
-        {
-          "type": "account",
-          "value": "1111222233"
-        },
-        {
-          "type": "bank",
-          "value": "Agricultural Development Bank"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400020",
-      "title": "Wedding Planning Scam",
-      "description": "Meena Adhikari from \"Perfect Wedding Events\" (+977-9812223344) took Rs 250,000 advance for wedding decoration and catering. Account 5555444433 at NIC Asia Bank. Disappeared one week before wedding date.",
-      "district": "Bhaktapur",
-      "createdAt": "2024-06-13T11:00:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Meena Adhikari"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9812223344"
-        },
-        {
-          "type": "account",
-          "value": "5555444433"
-        },
-        {
-          "type": "bank",
-          "value": "NIC Asia Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Perfect Wedding Events"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400021",
-      "title": "Religious Charity Fraud",
-      "description": "Person named Gopal Bhattarai (+977-9823334455) collecting donations for temple construction. Claimed to be from \"Pashupatinath Development Committee\". Account 7777666655 at Everest Bank. Temple construction never started.",
-      "district": "Kathmandu",
-      "createdAt": "2024-06-10T13:20:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Gopal Bhattarai"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9823334455"
-        },
-        {
-          "type": "account",
-          "value": "7777666655"
-        },
-        {
-          "type": "bank",
-          "value": "Everest Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Pashupatinath Development Committee"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400022",
-      "title": "Mobile Repair Shop Fraud",
-      "description": "Gave iPhone for screen repair to Bikash Mobile Center. Owner Bikash Shahi (+977-9834445566) said it would take 2 days. Paid Rs 8,000 to account 9999888877 at Citizens Bank. Shop closed next day, phone stolen.",
-      "district": "Kaski",
-      "createdAt": "2024-06-12T15:45:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Bikash Shahi"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9834445566"
-        },
-        {
-          "type": "account",
-          "value": "9999888877"
-        },
-        {
-          "type": "bank",
-          "value": "Citizens Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Bikash Mobile Center"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400023",
-      "title": "Gym Membership Fraud",
-      "description": "Fitness First Gym owner Sanjay Rana (+977-9845556677) sold annual membership for Rs 25,000. Payment to account 3333222211 at Machhapuchchhre Bank. Gym closed after 2 months, no refund provided.",
-      "district": "Pokhara",
-      "createdAt": "2024-06-11T17:00:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Sanjay Rana"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9845556677"
-        },
-        {
-          "type": "account",
-          "value": "3333222211"
-        },
-        {
-          "type": "bank",
-          "value": "Machhapuchchhre Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Fitness First Gym"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400024",
-      "title": "Taxi Service Scam",
-      "description": "Booked taxi through app \"QuickRide Nepal\". Driver Nabin Basnet (+977-9856667788) took advance Rs 15,000 for monthly office commute. Account 6666555544 at Prime Commercial Bank. Never showed up after first day.",
-      "district": "Lalitpur",
-      "createdAt": "2024-06-13T07:30:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Nabin Basnet"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9856667788"
-        },
-        {
-          "type": "account",
-          "value": "6666555544"
-        },
-        {
-          "type": "bank",
-          "value": "Prime Commercial Bank"
-        },
-        {
-          "type": "organization",
-          "value": "QuickRide Nepal"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400025",
-      "title": "Pet Adoption Scam",
-      "description": "Sangita Poudel advertising pure breed puppies on Facebook (+977-9867778899). Paid Rs 35,000 to account 2222111100 at Standard Chartered Bank. Received sick puppy, seller now unreachable.",
-      "district": "Kathmandu",
-      "createdAt": "2024-06-12T12:30:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Sangita Poudel"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9867778899"
-        },
-        {
-          "type": "account",
-          "value": "2222111100"
-        },
-        {
-          "type": "bank",
-          "value": "Standard Chartered Bank"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400026",
-      "title": "Phishing Email Attack",
-      "description": "Received email claiming to be from Nepal Electricity Authority. Asked to update account information via link. Email came from suspicious domain nepalelectricity-update.com.np",
-      "district": "Kathmandu",
-      "createdAt": "2024-06-13T09:00:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "organization",
-          "value": "Nepal Electricity Authority"
-        },
-        {
-          "type": "url",
-          "value": "nepalelectricity-update.com.np"
-        }
-      ],
-      "needsManualReview": true
-    },
-    {
-      "id": "c1718264400027",
-      "title": "Parcel Delivery Scam",
-      "description": "SMS from unknown number saying customs duty required for parcel. Link led to fake payment page. Almost paid Rs 2,500. No parcel was actually coming.",
-      "district": "Bhaktapur",
-      "createdAt": "2024-06-13T13:15:00.000Z",
-      "extractedEntities": [],
-      "needsManualReview": true
-    },
-    {
       "id": "c1718264400028",
-      "title": "Social Media Account Hack",
-      "description": "Facebook account hacked. Hacker posted investment scheme asking friends to contact +977-9878889900 and transfer money to account 4444333322 at Laxmi Bank for \"emergency help\".",
+      "title": "Marriage Proposal Scam - Gift Money Fraud",
+      "description": "Met person on matrimonial site claiming to be from USA. Anita Shrestha (+977-9889012345) asked Rs 125,000 for customs clearance of gift parcel. Paid to Prabhu Bank 66-77-889900-1122. Person disappeared.",
       "district": "Kathmandu",
-      "createdAt": "2024-06-12T19:00:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9878889900"
-        },
-        {
-          "type": "account",
-          "value": "4444333322"
-        },
-        {
-          "type": "bank",
-          "value": "Laxmi Bank"
-        }
-      ],
-      "needsManualReview": true
-    },
-    {
-      "id": "c1718264400029",
-      "title": "Fake Charity for Earthquake Victims",
-      "description": "Organization \"Nepal Relief Foundation\" collecting earthquake relief donations. Contact Ravi Karki (+977-9889990011) asking to send funds to account 5555777799 at Nepal SBI Bank. Organization not registered with Social Welfare Council.",
-      "district": "Sindhupalchok",
-      "createdAt": "2024-06-11T11:30:00.000Z",
+      "createdAt": "2024-06-28T11:00:00.000Z",
       "extractedEntities": [
         {
           "type": "person",
-          "value": "Ravi Karki"
+          "value": "Anita Shrestha"
         },
-        {
-          "type": "phone",
-          "value": "+977-9889990011"
-        },
-        {
-          "type": "account",
-          "value": "5555777799"
-        },
-        {
-          "type": "bank",
-          "value": "Nepal SBI Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Nepal Relief Foundation"
-        },
-        {
-          "type": "organization",
-          "value": "Social Welfare Council"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1718264400030",
-      "title": "Tourism Package Scam",
-      "description": "Booked Everest Base Camp trek with \"Himalayan Adventures Pvt Ltd\". Guide Purna Sherpa (+977-9800011223) took Rs 180,000 advance to account 8888777766 at Rastriya Banijya Bank. Company fake, money lost.",
-      "district": "Solukhumbu",
-      "createdAt": "2024-06-10T10:00:00.000Z",
-      "extractedEntities": [
-        {
-          "type": "person",
-          "value": "Purna Sherpa"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9800011223"
-        },
-        {
-          "type": "account",
-          "value": "8888777766"
-        },
-        {
-          "type": "bank",
-          "value": "Rastriya Banijya Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Himalayan Adventures Pvt Ltd"
-        },
-        {
-          "type": "location",
-          "value": "Everest Base Camp"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118116",
-      "title": "eSewa Phishing Scam",
-      "description": "Received SMS from +977-9812345678 claiming to be eSewa support. Sita Sharma asked me to verify account by clicking link esewa-verify.com. Lost Rs 25,000 from account 1234567890.",
-      "district": "Kathmandu",
-      "createdAt": "2026-06-02T21:09:35.587Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9812345678"
-        },
-        {
-          "type": "phone",
-          "value": "1234567890"
-        },
-        {
-          "type": "account",
-          "value": "1234567890"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118123",
-      "title": "Facebook Marketplace Fraud",
-      "description": "Purchased iPhone from seller Rajesh Thapa on Facebook. Sent Rs 80,000 to Khalti account 9876543210. Never received phone. Contact: +977-9841122334.",
-      "district": "Pokhara",
-      "createdAt": "2026-06-03T00:27:25.361Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "9876543210"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9841122334"
-        },
-        {
-          "type": "account",
-          "value": "9876543210"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118124",
-      "title": "IME Pay Account Takeover",
-      "description": "Someone hacked my IME Pay account 5432109876. Made unauthorized transaction of Rs 45,000 to account 9988776655. Suspect involved: Prakash Adhikari at +977-9812223344.",
-      "district": "Lalitpur",
-      "createdAt": "2026-06-08T09:49:26.199Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "5432109876"
-        },
-        {
-          "type": "phone",
-          "value": "9988776655"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9812223344"
-        },
-        {
-          "type": "account",
-          "value": "5432109876"
-        },
-        {
-          "type": "account",
-          "value": "9988776655"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118125",
-      "title": "Online Shopping Scam - Daraz Impersonation",
-      "description": "Website daraz-nepal.com looked like real Daraz. Ordered laptop, paid Rs 120,000 to bank account 7766554433 at NIC Asia Bank. Never delivered. Seller name: Binod KC, phone: +977-9834567890.",
-      "district": "Chitwan",
-      "createdAt": "2026-06-05T22:47:49.109Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "7766554433"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9834567890"
-        },
-        {
-          "type": "account",
-          "value": "7766554433"
-        },
-        {
-          "type": "bank",
-          "value": "NIC Asia Bank"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118126",
-      "title": "OLX Vehicle Fraud",
-      "description": "Posted ad for Yamaha FZ bike on OLX. Buyer Mohan Karki (+977-9823456789) sent fake payment screenshot for Rs 185,000. Asked to transfer ownership before actual payment to account 4433221100.",
-      "district": "Bhaktapur",
-      "createdAt": "2026-05-25T02:14:17.029Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9823456789"
-        },
-        {
-          "type": "phone",
-          "value": "4433221100"
-        },
-        {
-          "type": "account",
-          "value": "4433221100"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118127",
-      "title": "Khalti Account Compromise",
-      "description": "My Khalti account 9998887776 was accessed from unknown device. Rs 35,000 transferred to merchant account 6655443322. Support email mentioned contact: support@khalti-help.com (fake domain). Suspect: Dipak Shrestha.",
-      "district": "Biratnagar",
-      "createdAt": "2026-06-08T01:36:00.697Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "9998887776"
-        },
-        {
-          "type": "phone",
-          "value": "6655443322"
-        },
-        {
-          "type": "account",
-          "value": "9998887776"
-        },
-        {
-          "type": "account",
-          "value": "6655443322"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118128",
-      "title": "Land Registration Document Forgery",
-      "description": "Ram Bahadur Magar forged land ownership documents in Nawalparasi. Sold 5 ropani land at Gaindakot for Rs 2,500,000 to multiple buyers. Original owner: Lakshmi Devi. Fake documents used from ward office. Contact: +977-9845678901. Bank account: 1122334455 at Machhapuchhre Bank.",
-      "district": "Nawalparasi",
-      "createdAt": "2026-05-27T08:32:33.668Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9845678901"
-        },
-        {
-          "type": "phone",
-          "value": "1122334455"
-        },
-        {
-          "type": "bank",
-          "value": "Machhapuchhre Bank"
-        },
-        {
-          "type": "location",
-          "value": "Nawalparasi"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118129",
-      "title": "Fake Medical Treatment Scam - Cancer Cure",
-      "description": "Dr. Suresh Khadka claimed to cure stage 4 cancer with herbal medicine at Healing Center Butwal. Charged Rs 850,000 from 15 families. Used certificates from fake Indian medical institute. Contact: +977-9856781234, +977-9867892345. Received payments to account 2233445566 at Kumari Bank.",
-      "district": "Butwal",
-      "createdAt": "2026-05-28T09:51:21.107Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9856781234"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9867892345"
-        },
-        {
-          "type": "phone",
-          "value": "2233445566"
-        },
-        {
-          "type": "account",
-          "value": "2233445566"
-        },
-        {
-          "type": "bank",
-          "value": "Kumari Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Healing Center"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118130",
-      "title": "Fake Marriage Bureau Scam",
-      "description": "Shanti Marriage Bureau in Janakpur charged Rs 150,000 advance for USA matches. Owner Kiran Jha (+977-9878901234) showed fake profiles. Collected money in account 3344556677 at NMB Bank. 8 victims reported. Office location: Janakpur-4, Ramanand Chowk.",
-      "district": "Janakpur",
-      "createdAt": "2026-05-17T18:24:09.497Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9878901234"
-        },
-        {
-          "type": "phone",
-          "value": "3344556677"
-        },
-        {
-          "type": "account",
-          "value": "3344556677"
-        },
-        {
-          "type": "person",
-          "value": "Kiran Jha"
-        },
-        {
-          "type": "bank",
-          "value": "NMB Bank"
-        },
-        {
-          "type": "location",
-          "value": "Janakpur"
-        },
-        {
-          "type": "organization",
-          "value": "Shanti Marriage Bureau"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118131",
-      "title": "Construction Material Fraud",
-      "description": "Himalayan Suppliers promised delivery of cement and steel for building construction. Owner Tej Bahadur Gurung (+977-9889012345) took advance Rs 1,200,000 via account 4455667788 at Siddhartha Bank. Never delivered materials. 3 contractors affected in Pokhara.",
-      "district": "Pokhara",
-      "createdAt": "2026-05-30T22:15:32.566Z",
-      "extractedEntities": [
         {
           "type": "phone",
           "value": "+977-9889012345"
         },
         {
-          "type": "phone",
-          "value": "4455667788"
-        },
-        {
           "type": "account",
-          "value": "4455667788"
-        },
-        {
-          "type": "person",
-          "value": "Tej Bahadur Gurung"
+          "value": "66-77-889900-1122"
         },
         {
           "type": "bank",
-          "value": "Siddhartha Bank"
+          "value": "Prabhu Bank"
         },
         {
           "type": "location",
-          "value": "Pokhara"
-        },
-        {
-          "type": "organization",
-          "value": "Himalayan Suppliers"
+          "value": "USA"
         }
       ],
       "needsManualReview": false
     },
     {
-      "id": "c1781351118132",
-      "title": "Fake Government Job Offer - Nepal Police Constable",
-      "description": "Manish Rai claimed to be Nepal Police recruitment officer. Charged Rs 500,000 for guaranteed constable position. Collected from 12 candidates via account 5566778899 at Prabhu Bank. Contact: +977-9890123456. Used fake letterhead and seal.",
-      "district": "Dharan",
-      "createdAt": "2026-06-08T17:05:27.004Z",
+      "id": "c1718264400029",
+      "title": "Online Dating Scam - Emergency Money",
+      "description": "Connected with Anita Shrestha on dating app. After 2 months, she claimed emergency and asked Rs 200,000. Sent to Prabhu Bank account 66-77-889900-1122. She stopped responding. Number +977-9889012345 switched off.",
+      "district": "Lalitpur",
+      "createdAt": "2024-06-29T16:15:00.000Z",
       "extractedEntities": [
         {
-          "type": "phone",
-          "value": "5566778899"
+          "type": "person",
+          "value": "Anita Shrestha"
         },
         {
           "type": "phone",
-          "value": "+977-9890123456"
+          "value": "+977-9889012345"
         },
         {
           "type": "account",
-          "value": "5566778899"
+          "value": "66-77-889900-1122"
         },
         {
           "type": "bank",
@@ -1133,378 +712,12 @@
       "needsManualReview": false
     },
     {
-      "id": "c1781351118133",
-      "title": "Vehicle Registration Number Cloning",
-      "description": "Found my vehicle Ba 2 Kha 1234 being used by duplicate car. Registration cloned in Birgunj. Suspect Anil Yadav (+977-9801234567) runs vehicle document service. Multiple vehicles with same number plate. Connected to account 6677889900 at Everest Bank.",
-      "district": "Birgunj",
-      "createdAt": "2026-06-11T19:00:02.851Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9801234567"
-        },
-        {
-          "type": "phone",
-          "value": "6677889900"
-        },
-        {
-          "type": "account",
-          "value": "6677889900"
-        },
-        {
-          "type": "person",
-          "value": "Anil Yadav"
-        },
-        {
-          "type": "bank",
-          "value": "Everest Bank"
-        },
-        {
-          "type": "location",
-          "value": "Birgunj"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118134",
-      "title": "Cooperative Embezzlement - Samriddhi Bachat Sahakari",
-      "description": "Chairman Gopal Prasad Koirala embezzled Rs 15,000,000 from cooperative funds. 120 members affected. Transferred to personal account 7788990011 at Global IME Bank and property under name Krishna Koirala (relative). Office: Hetauda-10. Contact: +977-9812345670.",
-      "district": "Hetauda",
-      "createdAt": "2026-06-09T08:11:27.614Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "7788990011"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9812345670"
-        },
-        {
-          "type": "account",
-          "value": "7788990011"
-        },
-        {
-          "type": "person",
-          "value": "Gopal Prasad Koirala"
-        },
-        {
-          "type": "bank",
-          "value": "Global IME Bank"
-        },
-        {
-          "type": "location",
-          "value": "Hetauda-10"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118135",
-      "title": "Fake Educational Certificate - MBA Degree",
-      "description": "Apex Education Consultancy sold fake MBA degrees from non-existent Indian universities. Owner Bikash Sharma (+977-9823456701) charged Rs 250,000 per certificate. Account: 8899001122 at Century Bank. 18 students discovered fraud during job verification.",
-      "district": "Kathmandu",
-      "createdAt": "2026-05-31T17:44:34.907Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9823456701"
-        },
-        {
-          "type": "phone",
-          "value": "8899001122"
-        },
-        {
-          "type": "person",
-          "value": "Bikash Sharma"
-        },
-        {
-          "type": "bank",
-          "value": "Century Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Apex Education Consultancy"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118136",
-      "title": "Electricity Meter Tampering Ring",
-      "description": "Discovered organized group led by technician Rajendra Tamang (+977-9834567812) tampering electricity meters in Gorkha. Charged Rs 50,000 per household for reduced bills. NEA lost estimated Rs 2,000,000. Payment via account 9900112233 at Agriculture Development Bank.",
-      "district": "Gorkha",
-      "createdAt": "2026-06-01T07:25:22.458Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9834567812"
-        },
-        {
-          "type": "phone",
-          "value": "9900112233"
-        },
-        {
-          "type": "account",
-          "value": "9900112233"
-        },
-        {
-          "type": "person",
-          "value": "Rajendra Tamang"
-        },
-        {
-          "type": "bank",
-          "value": "Agriculture Development Bank"
-        },
-        {
-          "type": "location",
-          "value": "Gorkha"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118137",
-      "title": "Fake Foreign Employment - Qatar Job",
-      "description": "Manpower Agency 'Gulf Dreams' owned by Santosh Karki promised Qatar construction jobs. Charged Rs 180,000 per person. 25 workers stranded. Account: 0011223344 at Rastriya Banijya Bank. Contact: +977-9845678923, office: Baglung Buspark.",
-      "district": "Baglung",
-      "createdAt": "2026-05-30T15:57:50.779Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "0011223344"
-        },
-        {
-          "type": "phone",
-          "value": "+977-9845678923"
-        },
-        {
-          "type": "bank",
-          "value": "Rastriya Banijya Bank"
-        },
-        {
-          "type": "organization",
-          "value": "Manpower Agency"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118138",
-      "title": "Seed and Fertilizer Fraud - Agricultural Scam",
-      "description": "Kisan Suppliers sold fake hybrid vegetable seeds and expired fertilizer in Chitwan. Farmers lost entire season crops. Owner Narayan Adhikari (+977-9856789034) collected Rs 800,000 via account 1122334466 at Nepal Bank. Affected 40+ farmers.",
+      "id": "c1718264400030",
+      "title": "Fake Solar Panel Installation",
+      "description": "Green Energy Solutions representative sold solar system for Rs 380,000. After installation, system never worked. Company vanished after taking money.",
       "district": "Chitwan",
-      "createdAt": "2026-05-25T21:00:54.955Z",
+      "createdAt": "2024-06-30T10:00:00.000Z",
       "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9856789034"
-        },
-        {
-          "type": "phone",
-          "value": "1122334466"
-        },
-        {
-          "type": "account",
-          "value": "1122334466"
-        },
-        {
-          "type": "person",
-          "value": "Narayan Adhikari"
-        },
-        {
-          "type": "bank",
-          "value": "Nepal Bank"
-        },
-        {
-          "type": "location",
-          "value": "Chitwan"
-        },
-        {
-          "type": "organization",
-          "value": "Kisan Suppliers"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118139",
-      "title": "Fake Gold Selling Scheme",
-      "description": "Sagar Gold House in Nepalgunj sold gold-plated brass as 24K gold. Owner Deepak Thakur (+977-9867890145) ran shop for 3 months. Collected Rs 2,800,000 stored in account 2233445577 at Laxmi Bank. 35 customers bought fake jewelry.",
-      "district": "Nepalgunj",
-      "createdAt": "2026-06-07T10:14:19.420Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9867890145"
-        },
-        {
-          "type": "phone",
-          "value": "2233445577"
-        },
-        {
-          "type": "account",
-          "value": "2233445577"
-        },
-        {
-          "type": "person",
-          "value": "Deepak Thakur"
-        },
-        {
-          "type": "bank",
-          "value": "Laxmi Bank"
-        },
-        {
-          "type": "location",
-          "value": "Nepalgunj"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118140",
-      "title": "Insurance Premium Fraud",
-      "description": "Fake insurance agent Prabesh Khatri (+977-9878901256) posed as Nepal Life Insurance representative. Collected premium Rs 650,000 from 22 families. Money deposited to personal account 3344556688 at Prime Bank. Used forged policy documents.",
-      "district": "Dhangadhi",
-      "createdAt": "2026-06-03T21:16:09.926Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9878901256"
-        },
-        {
-          "type": "phone",
-          "value": "3344556688"
-        },
-        {
-          "type": "account",
-          "value": "3344556688"
-        },
-        {
-          "type": "person",
-          "value": "Prabesh Khatri"
-        },
-        {
-          "type": "bank",
-          "value": "Prime Bank"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118141",
-      "title": "Fake Veterinary Medicines",
-      "description": "Cattle Care Center sold fake livestock vaccines in Dang. Owner Krishna Chaudhary (+977-9889012367) caused death of 45 animals. Charged Rs 400,000 total. Account: 4455667799 at Citizens Bank. Farmers filed group complaint.",
-      "district": "Dang",
-      "createdAt": "2026-06-04T05:17:42.640Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9889012367"
-        },
-        {
-          "type": "phone",
-          "value": "4455667799"
-        },
-        {
-          "type": "person",
-          "value": "Krishna Chaudhary"
-        },
-        {
-          "type": "bank",
-          "value": "Citizens Bank"
-        },
-        {
-          "type": "location",
-          "value": "Dang"
-        },
-        {
-          "type": "organization",
-          "value": "Cattle Care Center"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118142",
-      "title": "Microfinance Interest Rate Manipulation",
-      "description": "Sambriddhi Microfinance manager Ritu Shrestha (+977-9890123478) altered loan agreements. Charged 48% interest instead of agreed 18%. Affected 65 borrowers, excess collection Rs 3,200,000 to account 5566778800 at Sunrise Bank.",
-      "district": "Kailali",
-      "createdAt": "2026-06-11T18:13:08.958Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9890123478"
-        },
-        {
-          "type": "phone",
-          "value": "5566778800"
-        },
-        {
-          "type": "account",
-          "value": "5566778800"
-        },
-        {
-          "type": "person",
-          "value": "Ritu Shrestha"
-        },
-        {
-          "type": "bank",
-          "value": "Sunrise Bank"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118143",
-      "title": "Fake Driving License Racket",
-      "description": "Transport office helper Arjun Basnet (+977-9801234589) issued fake driving licenses without test. Charged Rs 35,000 per license. 28 fake licenses issued. Money collected in account 6677889911 at Sanima Bank. Birgunj transport office involved.",
-      "district": "Parsa",
-      "createdAt": "2026-06-12T14:21:10.643Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9801234589"
-        },
-        {
-          "type": "phone",
-          "value": "6677889911"
-        },
-        {
-          "type": "account",
-          "value": "6677889911"
-        },
-        {
-          "type": "bank",
-          "value": "Sanima Bank"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118144",
-      "title": "Solar Panel Installation Fraud",
-      "description": "Green Energy Solutions took advance for solar installation. Owner Madhav Pokharel (+977-9812345690) collected Rs 950,000 from 8 households. Account: 7788990022 at Himalayan Bank. Installed substandard Chinese panels, systems failed within weeks.",
-      "district": "Makwanpur",
-      "createdAt": "2026-06-03T17:26:55.102Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9812345690"
-        },
-        {
-          "type": "phone",
-          "value": "7788990022"
-        },
-        {
-          "type": "person",
-          "value": "Madhav Pokharel"
-        },
-        {
-          "type": "bank",
-          "value": "Himalayan Bank"
-        },
         {
           "type": "organization",
           "value": "Green Energy Solutions"
@@ -1513,293 +726,330 @@
       "needsManualReview": false
     },
     {
-      "id": "c1781351118145",
-      "title": "Fake Ayurvedic Medicine - Diabetes Cure",
-      "description": "Himalayan Aushadhi Kendra claimed permanent diabetes cure. Sold powder packets for Rs 85,000 per patient. Owner Ganesh Bhattarai (+977-9823456801) collected Rs 1,200,000 from 14 diabetic patients via account 8899001133 at NIC Asia Bank. No medical effect.",
-      "district": "Palpa",
-      "createdAt": "2026-05-15T11:47:48.938Z",
+      "id": "c1718264400031",
+      "title": "Car Purchase Scam",
+      "description": "Found car for sale on social media. Paid Rs 1,500,000 advance. Seller disappeared before document transfer. Police complaint filed but no progress.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-01T13:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400032",
+      "title": "Fake Charity Donation Scam",
+      "description": "Received call for earthquake relief donation. Donated Rs 50,000 but later found out organization does not exist. No receipt provided.",
+      "district": "Gorkha",
+      "createdAt": "2024-07-02T09:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400033",
+      "title": "Land Sale Fraud - Fake Documents",
+      "description": "Suresh Karki (+977-9890123456) sold land plot in Kathmandu for Rs 8,500,000. Payment made to Nepal Bank account 77-88-990011-2233. Later discovered land was already sold to someone else. Documents were forged.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-03T11:30:00.000Z",
       "extractedEntities": [
         {
-          "type": "phone",
-          "value": "+977-9823456801"
+          "type": "person",
+          "value": "Suresh Karki"
         },
         {
           "type": "phone",
-          "value": "8899001133"
+          "value": "+977-9890123456"
         },
         {
           "type": "account",
-          "value": "8899001133"
-        },
-        {
-          "type": "person",
-          "value": "Ganesh Bhattarai"
+          "value": "77-88-990011-2233"
         },
         {
           "type": "bank",
-          "value": "NIC Asia Bank"
+          "value": "Nepal Bank"
         }
       ],
       "needsManualReview": false
     },
     {
-      "id": "c1781351118146",
-      "title": "Fake Temple Donation Scam",
-      "description": "Group posing as Pashupatinath Temple committee collected donations for renovation. Leader Mahesh Ghimire (+977-9834567912) used fake receipts. Collected Rs 750,000 via account 9900112244 at Nepal Bangladesh Bank. 45 devotees affected across multiple districts.",
-      "district": "Kathmandu",
-      "createdAt": "2026-05-14T23:52:28.389Z",
+      "id": "c1718264400034",
+      "title": "Apartment Booking Scam",
+      "description": "Suresh Karki advertised apartment in Lalitpur. Paid Rs 1,200,000 booking amount to Nepal Bank 77-88-990011-2233. Builder never existed. Contact +977-9890123456 belongs to different person now.",
+      "district": "Lalitpur",
+      "createdAt": "2024-07-04T14:45:00.000Z",
       "extractedEntities": [
         {
-          "type": "phone",
-          "value": "+977-9834567912"
+          "type": "person",
+          "value": "Suresh Karki"
         },
         {
           "type": "phone",
-          "value": "9900112244"
+          "value": "+977-9890123456"
         },
         {
           "type": "account",
-          "value": "9900112244"
+          "value": "77-88-990011-2233"
         },
         {
           "type": "bank",
-          "value": "Nepal Bangladesh Bank"
+          "value": "Nepal Bank"
         }
       ],
       "needsManualReview": false
     },
     {
-      "id": "c1781351118147",
-      "title": "Fake Visa Processing - Australia Student Visa",
-      "description": "Dream Abroad Consultancy promised guaranteed Australian student visa. Owner Suman Rijal (+977-9845679023) charged Rs 400,000 per application. 9 students received fake visa stamps. Account: 0011223355 at Standard Chartered Bank. Office: Putalisadak, Kathmandu.",
+      "id": "c1718264400035",
+      "title": "AliExpress Replica Scam",
+      "description": "Ordered brand products worth Rs 45,000 from suspicious AliExpress-like website. Received counterfeit items. Website disappeared after complaints.",
       "district": "Kathmandu",
-      "createdAt": "2026-05-25T08:58:47.650Z",
+      "createdAt": "2024-07-05T10:20:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400036",
+      "title": "Facebook Marketplace Fraud",
+      "description": "Bought laptop for Rs 85,000 through Facebook Marketplace. Met seller in public place but laptop stopped working after 2 days. Seller account deleted.",
+      "district": "Pokhara",
+      "createdAt": "2024-07-06T15:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400037",
+      "title": "Fake Flight Ticket Agency",
+      "description": "Travel Mart Nepal agent Bikash Lama (+977-9801234568) offered cheap Dubai tickets. Paid Rs 95,000 to IME Pay 9801234568. Tickets were fake. Denied boarding at airport.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-07T08:00:00.000Z",
       "extractedEntities": [
         {
-          "type": "phone",
-          "value": "+977-9845679023"
-        },
-        {
-          "type": "phone",
-          "value": "0011223355"
-        },
-        {
           "type": "person",
-          "value": "Suman Rijal"
+          "value": "Bikash Lama"
         },
         {
-          "type": "bank",
-          "value": "Standard Chartered Bank"
+          "type": "phone",
+          "value": "+977-9801234568"
         },
         {
-          "type": "location",
-          "value": "Putalisadak, Kathmandu"
+          "type": "account",
+          "value": "9801234568"
         },
         {
           "type": "organization",
-          "value": "Dream Abroad Consultancy"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118148",
-      "title": "Real Estate Double Booking Fraud",
-      "description": "Property dealer Ramesh Pradhan (+977-9856780134) sold same apartment to 3 different buyers in Bharatpur. Each paid Rs 4,500,000. Total fraud Rs 13,500,000. Payments to accounts 1122334477, 2233445588, 3344556699 at different banks. Used forged ownership documents.",
-      "district": "Bharatpur",
-      "createdAt": "2026-06-13T08:44:10.818Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9856780134"
+          "value": "Travel Mart Nepal"
         },
         {
-          "type": "phone",
-          "value": "1122334477"
-        },
-        {
-          "type": "phone",
-          "value": "2233445588"
-        },
-        {
-          "type": "phone",
-          "value": "3344556699"
-        },
-        {
-          "type": "person",
-          "value": "Ramesh Pradhan"
+          "type": "organization",
+          "value": "IME Pay"
         },
         {
           "type": "location",
-          "value": "Bharatpur"
+          "value": "Dubai"
         }
       ],
       "needsManualReview": false
     },
     {
-      "id": "c1781351118149",
-      "title": "Water Supply Pipe Tender Manipulation",
-      "description": "Municipal contractor Lokendra Baral (+977-9867891245) submitted fake quotations for water pipeline project. Overcharged Rs 2,100,000. Payment via account 4455667700 at Bank of Kathmandu. Supplied substandard HDPE pipes in Tulsipur municipality.",
-      "district": "Tulsipur",
-      "createdAt": "2026-06-09T06:10:50.594Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9867891245"
-        },
-        {
-          "type": "phone",
-          "value": "4455667700"
-        },
-        {
-          "type": "account",
-          "value": "4455667700"
-        },
-        {
-          "type": "bank",
-          "value": "Bank of Kathmandu"
-        },
-        {
-          "type": "location",
-          "value": "Tulsipur"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118150",
-      "title": "Fake Remittance Service",
-      "description": "Fast Money Transfer claimed to send money to India and Gulf countries. Owner Bijay Rana (+977-9878902356) took Rs 1,850,000 from 32 customers. Money never reached recipients. Account: 5566778811 at Muktinath Bikas Bank. Office suddenly closed in Itahari.",
-      "district": "Itahari",
-      "createdAt": "2026-05-23T01:22:18.623Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9878902356"
-        },
-        {
-          "type": "phone",
-          "value": "5566778811"
-        },
-        {
-          "type": "person",
-          "value": "Bijay Rana"
-        },
-        {
-          "type": "bank",
-          "value": "Muktinath Bikas Bank"
-        },
-        {
-          "type": "location",
-          "value": "Itahari"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118151",
-      "title": "Tourist Guide Extortion Racket",
-      "description": "Group of fake tourist guides led by Kamal Gurung (+977-9889013467) overcharged tourists in Pokhara. Threatened cancellation if not paid. Collected estimated Rs 650,000 via accounts 6677889922, 7788990033 at Nabil Bank. 18 tourist groups affected.",
-      "district": "Pokhara",
-      "createdAt": "2026-06-03T15:18:10.827Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9889013467"
-        },
-        {
-          "type": "phone",
-          "value": "6677889922"
-        },
-        {
-          "type": "phone",
-          "value": "7788990033"
-        },
-        {
-          "type": "bank",
-          "value": "Nabil Bank"
-        },
-        {
-          "type": "location",
-          "value": "Pokhara"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118152",
-      "title": "Fake Government Tender Information",
-      "description": "Inside Tender Info service claimed to provide government tender results in advance. Owner Kedar Bhusal (+977-9890124578) charged Rs 75,000 per subscription. 16 contractors paid via account 8899001144 at Citizens Bank International. All information was public data.",
-      "district": "Lalitpur",
-      "createdAt": "2026-05-20T08:52:33.103Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9890124578"
-        },
-        {
-          "type": "phone",
-          "value": "8899001144"
-        },
-        {
-          "type": "account",
-          "value": "8899001144"
-        },
-        {
-          "type": "person",
-          "value": "Kedar Bhusal"
-        },
-        {
-          "type": "bank",
-          "value": "Citizens Bank"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118153",
-      "title": "Cooking Gas Cylinder Weight Manipulation",
-      "description": "Gas distributor Sunil Paudel (+977-9801235689) supplied underweight LPG cylinders in Sindhupalchok. Each cylinder short by 2-3 kg. Estimated fraud Rs 450,000 affecting 280 households. Business account: 9900112255 at Mega Bank.",
-      "district": "Sindhupalchok",
-      "createdAt": "2026-06-03T02:19:45.378Z",
-      "extractedEntities": [
-        {
-          "type": "phone",
-          "value": "+977-9801235689"
-        },
-        {
-          "type": "phone",
-          "value": "9900112255"
-        },
-        {
-          "type": "bank",
-          "value": "Mega Bank"
-        },
-        {
-          "type": "location",
-          "value": "Sindhupalchok"
-        }
-      ],
-      "needsManualReview": false
-    },
-    {
-      "id": "c1781351118154",
-      "title": "Fake Scholarship Scheme - Foreign Study",
-      "description": "International Education Foundation announced full scholarships for USA universities. Coordinator Anita Thapa (+977-9812346790) charged Rs 50,000 application fee. 42 students applied. Total collection Rs 2,100,000 to account 0011223366 at Nepal Investment Bank. All fake.",
+      "id": "c1718264400038",
+      "title": "Concert Ticket Scam",
+      "description": "Bought 4 concert tickets for Rs 25,000 from Bikash Lama via IME Pay 9801234568. Tickets were duplicate. Denied entry at venue. Contact +977-9801234568 blocked me.",
       "district": "Kathmandu",
-      "createdAt": "2026-05-23T17:47:26.782Z",
+      "createdAt": "2024-07-08T12:30:00.000Z",
       "extractedEntities": [
         {
-          "type": "phone",
-          "value": "+977-9812346790"
+          "type": "person",
+          "value": "Bikash Lama"
         },
         {
           "type": "phone",
-          "value": "0011223366"
+          "value": "+977-9801234568"
         },
         {
           "type": "account",
-          "value": "0011223366"
+          "value": "9801234568"
+        },
+        {
+          "type": "organization",
+          "value": "IME Pay"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400039",
+      "title": "Pyramid Scheme - Guaranteed Returns",
+      "description": "Quick Rich Network by Manoj Adhikari (+977-9812345679) promised 50% monthly returns. Invested Rs 300,000 to Laxmi Bank 88-99-001122-3344. After 3 months, website shutdown. Cannot withdraw.",
+      "district": "Pokhara",
+      "createdAt": "2024-07-09T11:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Manoj Adhikari"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9812345679"
+        },
+        {
+          "type": "account",
+          "value": "88-99-001122-3344"
+        },
+        {
+          "type": "bank",
+          "value": "Laxmi Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Quick Rich Network"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400040",
+      "title": "MLM Scam - Product Purchase Requirement",
+      "description": "Joined Quick Rich Network through Manoj Adhikari. Bought Rs 150,000 worth products for membership. Cannot sell products. Upline not responding. Phone +977-9812345679 busy always.",
+      "district": "Butwal",
+      "createdAt": "2024-07-10T14:15:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Manoj Adhikari"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9812345679"
+        },
+        {
+          "type": "organization",
+          "value": "Quick Rich Network"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400041",
+      "title": "Investment Club Ponzi Scheme",
+      "description": "Quick Rich Network collected Rs 250,000 from me. Manoj Adhikari said funds in international forex trading. Now company closed, money gone. Laxmi Bank account 88-99-001122-3344 frozen.",
+      "district": "Chitwan",
+      "createdAt": "2024-07-11T10:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Manoj Adhikari"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9812345679"
+        },
+        {
+          "type": "account",
+          "value": "88-99-001122-3344"
+        },
+        {
+          "type": "bank",
+          "value": "Laxmi Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Quick Rich Network"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400042",
+      "title": "Fake Medicine Online Store",
+      "description": "Ordered diabetes medicine from online pharmacy. Paid Rs 35,000 but received fake pills. No effect on health. Website now shows under maintenance.",
+      "district": "Biratnagar",
+      "createdAt": "2024-07-12T09:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400043",
+      "title": "COVID Treatment Scam",
+      "description": "During COVID, someone sold fake Remdesivir injection for Rs 85,000. Patient condition worsened. Later found out medicine was counterfeit.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-13T13:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400044",
+      "title": "Bike Purchase Scam - Stolen Vehicle",
+      "description": "Bought motorcycle for Rs 165,000 from seller on social media. After 1 month, police seized bike saying it was stolen. Lost both bike and money.",
+      "district": "Dharan",
+      "createdAt": "2024-07-14T11:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400045",
+      "title": "Taxi Service Fraud",
+      "description": "Booked airport taxi online. Driver collected Rs 5,000 and disappeared with luggage during bathroom break. Taxi was not registered.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-15T07:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400046",
+      "title": "Electricity Bill Scam Call",
+      "description": "Received call claiming to be from NEA threatening to disconnect power. Asked to pay arrears to specific account. Later found bill was already paid. Call was scam.",
+      "district": "Lalitpur",
+      "createdAt": "2024-07-16T10:15:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "organization",
+          "value": "NEA"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400047",
+      "title": "Water Bill Fraud",
+      "description": "Someone impersonating water authority collected Rs 12,000 saying advance payment required. No receipt provided. Real bill came later.",
+      "district": "Bhaktapur",
+      "createdAt": "2024-07-17T14:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400048",
+      "title": "Fake Temple Donation Drive",
+      "description": "People came door-to-door collecting for temple construction. Donated Rs 25,000. Later found out temple committee never authorized collection.",
+      "district": "Janakpur",
+      "createdAt": "2024-07-18T09:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400049",
+      "title": "Spiritual Guru Scam",
+      "description": "Self-proclaimed guru promised to solve family problems. Collected Rs 150,000 for rituals. Nothing changed. Person disappeared after taking money.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-19T11:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400050",
+      "title": "Franchise Scam - Fake Tea Chain",
+      "description": "Invested Rs 850,000 for tea franchise. Santosh Poudel (+977-9823456780) from Tea Hub Nepal collected money for Nepal Investment Bank 99-00-112233-4455. No support provided. Brand not registered.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-20T10:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Santosh Poudel"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9823456780"
+        },
+        {
+          "type": "account",
+          "value": "99-00-112233-4455"
         },
         {
           "type": "bank",
@@ -1807,37 +1057,764 @@
         },
         {
           "type": "organization",
-          "value": "International Education Foundation"
+          "value": "Tea Hub Nepal"
         }
       ],
       "needsManualReview": false
     },
     {
-      "id": "c1781351118155",
-      "title": "Motorcycle Theft and Re-registration Ring",
-      "description": "Organized gang led by Dinesh Karki (+977-9823457801) stole motorcycles and re-registered with fake documents. 15 motorcycles recovered. Vehicle broker Santosh Ale (+977-9834568912) connected. Money laundered through account 1122334488 at Machhapuchhre Bank.",
-      "district": "Nuwakot",
-      "createdAt": "2026-06-04T23:46:41.128Z",
+      "id": "c1718264400051",
+      "title": "Restaurant Franchise Fraud",
+      "description": "Tea Hub Nepal promised restaurant franchise. Santosh Poudel took Rs 1,200,000 for Nepal Investment Bank account 99-00-112233-4455. Setup never completed. Contact +977-9823456780 unreachable.",
+      "district": "Pokhara",
+      "createdAt": "2024-07-21T13:15:00.000Z",
       "extractedEntities": [
         {
-          "type": "phone",
-          "value": "+977-9823457801"
+          "type": "person",
+          "value": "Santosh Poudel"
         },
         {
           "type": "phone",
-          "value": "+977-9834568912"
-        },
-        {
-          "type": "phone",
-          "value": "1122334488"
+          "value": "+977-9823456780"
         },
         {
           "type": "account",
-          "value": "1122334488"
+          "value": "99-00-112233-4455"
         },
         {
           "type": "bank",
-          "value": "Machhapuchhre Bank"
+          "value": "Nepal Investment Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Tea Hub Nepal"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400052",
+      "title": "Fake Government Official - License Renewal",
+      "description": "Person claiming to be from Department of Transport called for driving license renewal. Asked Rs 15,000 for fast-track service. Later found out it was scam.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-22T11:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "organization",
+          "value": "Department of Transport"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400053",
+      "title": "Passport Fraud - Expedited Processing",
+      "description": "Claimed to work at passport office. Took Rs 45,000 for quick passport issuance. Passport never came. Complaint filed but person not traced.",
+      "district": "Lalitpur",
+      "createdAt": "2024-07-23T15:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400054",
+      "title": "Fake Influencer Product Promotion",
+      "description": "Instagram influencer promoted weight loss product. Paid Rs 18,000 for 3-month supply. Product was fake, caused health issues. Influencer account deleted.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-24T10:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400055",
+      "title": "YouTube Channel Monetization Scam",
+      "description": "Service promised YouTube monetization for Rs 35,000. Nothing happened after payment. Channel still not monetized. Company not responding.",
+      "district": "Pokhara",
+      "createdAt": "2024-07-25T14:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400056",
+      "title": "Fake Agricultural Seeds Scam",
+      "description": "Bought high-yield seed variety for Rs 75,000. Seeds never germinated. Company AgroTech Solutions disappeared. Lost entire farming season.",
+      "district": "Chitwan",
+      "createdAt": "2024-07-26T09:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "organization",
+          "value": "AgroTech Solutions"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400057",
+      "title": "Poultry Farm Investment Fraud",
+      "description": "Invested Rs 450,000 in cooperative poultry farm. No returns received. Farm does not exist. Organizers absconded with money.",
+      "district": "Jhapa",
+      "createdAt": "2024-07-27T11:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400058",
+      "title": "Microsoft Tech Support Scam",
+      "description": "Received call from person claiming Microsoft detected virus on my computer. Gave remote access and paid Rs 25,000. Later found it was scam and data was stolen.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-28T10:15:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "organization",
+          "value": "Microsoft"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400059",
+      "title": "Antivirus Software Scam",
+      "description": "Pop-up on laptop said system infected. Called support number, paid Rs 18,000 for fake antivirus. Computer slowed down more after installation.",
+      "district": "Lalitpur",
+      "createdAt": "2024-07-29T13:45:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400060",
+      "title": "Puppy Purchase Scam",
+      "description": "Ordered German Shepherd puppy online for Rs 45,000. Sent money but puppy never delivered. Seller stopped responding to messages.",
+      "district": "Kathmandu",
+      "createdAt": "2024-07-30T11:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400061",
+      "title": "Gold Investment Scheme Fraud",
+      "description": "Golden Future Investments promised 40% annual returns on gold investment. Manager Rajan Basnet (+977-9834567890) collected Rs 600,000 to Citizen Bank 00-11-223344-5566. Company vanished after 6 months.",
+      "district": "Kathmandu",
+      "createdAt": "2024-08-01T10:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Rajan Basnet"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9834567890"
+        },
+        {
+          "type": "account",
+          "value": "00-11-223344-5566"
+        },
+        {
+          "type": "bank",
+          "value": "Citizen Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Golden Future Investments"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400062",
+      "title": "Diamond Trading Scam",
+      "description": "Rajan Basnet from Golden Future Investments offered diamond trading opportunity. Invested Rs 750,000 to Citizen Bank 00-11-223344-5566. Office locked, phones +977-9834567890 disconnected.",
+      "district": "Pokhara",
+      "createdAt": "2024-08-02T14:30:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Rajan Basnet"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9834567890"
+        },
+        {
+          "type": "account",
+          "value": "00-11-223344-5566"
+        },
+        {
+          "type": "bank",
+          "value": "Citizen Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Golden Future Investments"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400063",
+      "title": "Room Rental Advance Scam",
+      "description": "Paid 3 months advance rent of Rs 60,000 for room near college. Owner took money and disappeared. Room was already rented to someone else.",
+      "district": "Kathmandu",
+      "createdAt": "2024-08-03T09:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400064",
+      "title": "Office Space Scam",
+      "description": "Rented office space for business. Paid Rs 250,000 as deposit. After 2 weeks, real owner showed up saying property was illegally rented.",
+      "district": "Lalitpur",
+      "createdAt": "2024-08-04T11:15:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400065",
+      "title": "Fake Luxury Watch Sale",
+      "description": "Bought Rolex watch from online seller for Rs 285,000. Watch was counterfeit. Seller disappeared after sale. Cannot trace the person.",
+      "district": "Kathmandu",
+      "createdAt": "2024-08-05T15:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400066",
+      "title": "Designer Bag Scam",
+      "description": "Ordered designer handbag for Rs 95,000 from Instagram seller. Received fake item worth maybe Rs 2,000. Seller account deleted immediately.",
+      "district": "Pokhara",
+      "createdAt": "2024-08-06T12:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400067",
+      "title": "Web Development Scam",
+      "description": "Hired developer for company website. Paid Rs 125,000 advance. Developer disappeared after 2 weeks with no deliverable. Domain and hosting also not purchased.",
+      "district": "Kathmandu",
+      "createdAt": "2024-08-07T10:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400068",
+      "title": "Event Management Fraud",
+      "description": "Booked event management company for wedding. Paid Rs 350,000 advance. Company disappeared 1 week before event. Had to arrange everything last minute.",
+      "district": "Chitwan",
+      "createdAt": "2024-08-08T13:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400069",
+      "title": "Visa Processing Scam - Multiple Countries",
+      "description": "Visa World Nepal by Kamal Nepal (+977-9845678902) promised Japan work visa. Paid Rs 380,000 to Everest Bank 11-22-334455-6699. Visa rejected, no refund. Office closed.",
+      "district": "Kathmandu",
+      "createdAt": "2024-08-09T11:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Kamal Nepal"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9845678902"
+        },
+        {
+          "type": "account",
+          "value": "11-22-334455-6699"
+        },
+        {
+          "type": "bank",
+          "value": "Everest Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Visa World Nepal"
+        },
+        {
+          "type": "location",
+          "value": "Japan"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400070",
+      "title": "Canada Visa Fraud",
+      "description": "Kamal Nepal from Visa World Nepal took Rs 520,000 for Canada student visa processing. Money sent to Everest Bank 11-22-334455-6699. Application rejected. Phone +977-9845678902 says wrong number.",
+      "district": "Pokhara",
+      "createdAt": "2024-08-10T14:45:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Kamal Nepal"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9845678902"
+        },
+        {
+          "type": "account",
+          "value": "11-22-334455-6699"
+        },
+        {
+          "type": "bank",
+          "value": "Everest Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Visa World Nepal"
+        },
+        {
+          "type": "location",
+          "value": "Canada"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718264400071",
+      "title": "Bitcoin Mining Scam",
+      "description": "Company promised Bitcoin mining returns. Invested Rs 400,000. After 3 months, website disappeared. Cannot contact company representatives.",
+      "district": "Kathmandu",
+      "createdAt": "2024-08-11T10:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400072",
+      "title": "NFT Investment Fraud",
+      "description": "Convinced to invest in NFT project. Paid Rs 250,000 for tokens. Project abandoned after launch. Tokens worthless now.",
+      "district": "Lalitpur",
+      "createdAt": "2024-08-12T15:15:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400073",
+      "title": "Coaching Center Fraud",
+      "description": "Enrolled in engineering entrance coaching. Paid Rs 85,000 for full course. After 1 month, center closed permanently. No refund provided.",
+      "district": "Biratnagar",
+      "createdAt": "2024-08-13T09:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400074",
+      "title": "Online Certificate Course Scam",
+      "description": "Paid Rs 45,000 for online digital marketing course. Certificate not recognized anywhere. Course content was copied from YouTube.",
+      "district": "Kathmandu",
+      "createdAt": "2024-08-14T11:30:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718264400075",
+      "title": "Fake Government Job Guarantee",
+      "description": "Agent promised government job for Rs 500,000. Said he has connections in ministry. Paid money but no job materialized. Agent disappeared completely.",
+      "district": "Kathmandu",
+      "createdAt": "2024-08-15T13:00:00.000Z",
+      "extractedEntities": [],
+      "needsManualReview": true
+    },
+    {
+      "id": "c1718570000001",
+      "title": "Fake Online Store - Electronics Fraud",
+      "description": "Ordered laptop from \"TechBazar Nepal\" website. Contact person Amit Kumar (+977-9847123456) asked for advance payment of Rs 95,000 to Khalti account 9847123456. Product never delivered, website now closed. Payment also went to NIC Asia Bank account 22-33-445566-7788.",
+      "district": "Butwal",
+      "createdAt": "2024-06-10T10:15:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Amit Kumar"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9847123456"
+        },
+        {
+          "type": "account",
+          "value": "9847123456"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "TechBazar Nepal"
+        },
+        {
+          "type": "organization",
+          "value": "Khalti"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000002",
+      "title": "Mobile Phone Scam - Same Network",
+      "description": "Purchased iPhone 15 from online seller. Person named Sunita Rai (+977-9847123456) demanded Rs 125,000. Sent money to Khalti 9847123456 and NIC Asia Bank 22-33-445566-7788. Received fake phone instead.",
+      "district": "Butwal",
+      "createdAt": "2024-06-11T14:30:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Sunita Rai"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9847123456"
+        },
+        {
+          "type": "account",
+          "value": "9847123456"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Khalti"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000003",
+      "title": "Camera Equipment Fraud - TechBazar",
+      "description": "TechBazar Nepal advertised DSLR camera. Amit Kumar confirmed order via +977-9847123456. Paid Rs 78,000 to account 22-33-445566-7788. Got tracking number from courier service \"FastDeliver Logistics\" but package never arrived.",
+      "district": "Butwal",
+      "createdAt": "2024-06-12T09:45:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Amit Kumar"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9847123456"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "TechBazar Nepal"
+        },
+        {
+          "type": "organization",
+          "value": "FastDeliver Logistics"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000004",
+      "title": "Land Sale Scam - Fake Documents",
+      "description": "Mr. Bikram Thapa (+977-9856234567) posed as land broker. Promised prime land in Butwal. Received Rs 850,000 via Global IME Bank account 55-66-778899-0011. Later found out land ownership papers were forged. Connected to \"PropertyDeal Realtors\" office.",
+      "district": "Butwal",
+      "createdAt": "2024-06-13T11:20:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Bikram Thapa"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9856234567"
+        },
+        {
+          "type": "account",
+          "value": "55-66-778899-0011"
+        },
+        {
+          "type": "bank",
+          "value": "Global IME Bank"
+        },
+        {
+          "type": "organization",
+          "value": "PropertyDeal Realtors"
+        },
+        {
+          "type": "location",
+          "value": "Butwal"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000005",
+      "title": "Rental Apartment Advance Payment Fraud",
+      "description": "Contacted Sunita Rai for apartment rental through PropertyDeal Realtors. She (+977-9856234567) demanded 6 months advance Rs 180,000 to Global IME account 55-66-778899-0011. Apartment was already rented to someone else. Office contact Bikram Thapa not responding.",
+      "district": "Butwal",
+      "createdAt": "2024-06-14T15:50:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Sunita Rai"
+        },
+        {
+          "type": "person",
+          "value": "Bikram Thapa"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9856234567"
+        },
+        {
+          "type": "account",
+          "value": "55-66-778899-0011"
+        },
+        {
+          "type": "bank",
+          "value": "Global IME Bank"
+        },
+        {
+          "type": "organization",
+          "value": "PropertyDeal Realtors"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000006",
+      "title": "Commercial Space Investment Scam",
+      "description": "PropertyDeal Realtors offered commercial shop investment opportunity. Bikram Thapa (+977-9856234567) showed fake ownership documents. Invested Rs 1,200,000 to account 55-66-778899-0011. Property doesn't exist at mentioned address.",
+      "district": "Butwal",
+      "createdAt": "2024-06-15T08:30:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Bikram Thapa"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9856234567"
+        },
+        {
+          "type": "account",
+          "value": "55-66-778899-0011"
+        },
+        {
+          "type": "bank",
+          "value": "Global IME Bank"
+        },
+        {
+          "type": "organization",
+          "value": "PropertyDeal Realtors"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000007",
+      "title": "Loan Approval Scam - Advance Fee Fraud",
+      "description": "Received call from Amit Kumar (+977-9847123456) claiming to be from \"QuickLoan Finance\". Promised Rs 500,000 loan approval. Paid processing fee Rs 35,000 to NIC Asia account 22-33-445566-7788. No loan sanctioned, office address fake.",
+      "district": "Butwal",
+      "createdAt": "2024-06-16T10:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Amit Kumar"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9847123456"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "QuickLoan Finance"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000008",
+      "title": "Credit Card Processing Fee Scam",
+      "description": "QuickLoan Finance representative contacted for credit card with high limit. Sunita Rai (+977-9847123456) asked Rs 28,000 processing charges to Khalti 9847123456. Card never issued. Same phone number as previous tech scams.",
+      "district": "Butwal",
+      "createdAt": "2024-06-17T13:15:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Sunita Rai"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9847123456"
+        },
+        {
+          "type": "account",
+          "value": "9847123456"
+        },
+        {
+          "type": "organization",
+          "value": "QuickLoan Finance"
+        },
+        {
+          "type": "organization",
+          "value": "Khalti"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000009",
+      "title": "Foreign Employment Visa Fraud",
+      "description": "Job consultant Bikram Thapa (+977-9856234567) from \"Global Career Solutions\" promised Malaysia work visa. Paid Rs 185,000 to Global IME account 55-66-778899-0011. Documents were fake, consultant disappeared. Office shared with PropertyDeal Realtors.",
+      "district": "Butwal",
+      "createdAt": "2024-06-18T09:30:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Bikram Thapa"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9856234567"
+        },
+        {
+          "type": "account",
+          "value": "55-66-778899-0011"
+        },
+        {
+          "type": "bank",
+          "value": "Global IME Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Global Career Solutions"
+        },
+        {
+          "type": "organization",
+          "value": "PropertyDeal Realtors"
+        },
+        {
+          "type": "location",
+          "value": "Malaysia"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000010",
+      "title": "Training Program Scam - Job Placement",
+      "description": "Global Career Solutions offered IT training with guaranteed job. Amit Kumar (+977-9847123456) collected Rs 65,000 training fee via NIC Asia 22-33-445566-7788. Training never started, office connected to TechBazar Nepal scam.",
+      "district": "Butwal",
+      "createdAt": "2024-06-19T11:45:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Amit Kumar"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9847123456"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "Global Career Solutions"
+        },
+        {
+          "type": "organization",
+          "value": "TechBazar Nepal"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000011",
+      "title": "Used Car Sale Fraud - Fake Registration",
+      "description": "Bought used car from Sunita Rai (+977-9856234567) advertised on Facebook. Paid Rs 675,000 to Global IME 55-66-778899-0011. Car registration was fake, vehicle was stolen. Seller linked to PropertyDeal Realtors network.",
+      "district": "Butwal",
+      "createdAt": "2024-06-20T14:20:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Sunita Rai"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9856234567"
+        },
+        {
+          "type": "account",
+          "value": "55-66-778899-0011"
+        },
+        {
+          "type": "bank",
+          "value": "Global IME Bank"
+        },
+        {
+          "type": "organization",
+          "value": "PropertyDeal Realtors"
+        }
+      ],
+      "needsManualReview": false
+    },
+    {
+      "id": "c1718570000012",
+      "title": "Motorcycle Advance Payment Scam",
+      "description": "Online seller from TechBazar Nepal offered new motorcycle. Amit Kumar (+977-9847123456) asked Rs 145,000 advance to Khalti 9847123456 and NIC Asia 22-33-445566-7788. Vehicle never delivered. Same network as electronics fraud cases.",
+      "district": "Butwal",
+      "createdAt": "2024-06-21T16:00:00.000Z",
+      "extractedEntities": [
+        {
+          "type": "person",
+          "value": "Amit Kumar"
+        },
+        {
+          "type": "phone",
+          "value": "+977-9847123456"
+        },
+        {
+          "type": "account",
+          "value": "9847123456"
+        },
+        {
+          "type": "account",
+          "value": "22-33-445566-7788"
+        },
+        {
+          "type": "bank",
+          "value": "NIC Asia Bank"
+        },
+        {
+          "type": "organization",
+          "value": "TechBazar Nepal"
+        },
+        {
+          "type": "organization",
+          "value": "Khalti"
         }
       ],
       "needsManualReview": false

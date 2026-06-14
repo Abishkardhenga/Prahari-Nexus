@@ -184,23 +184,6 @@ export default function DashboardLayout({ children, sidebarContent }: DashboardL
           sidebarOpen ? 'ml-64' : 'ml-20'
         }`}
       >
-        {/* Top Header */}
-        <header className="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-6">
-          <div>
-            <h2 className="text-lg font-semibold text-slate-900">
-              {navigation.find((item) => item.href === pathname)?.name || 'Dashboard'}
-            </h2>
-            <p className="text-xs text-slate-500">
-              Welcome back, {user?.name}
-            </p>
-          </div>
-          <div className="flex items-center gap-4">
-            <div className="px-3 py-1.5 bg-blue-50 border border-blue-200 text-blue-700 text-xs font-medium">
-              {user?.role?.toUpperCase()}
-            </div>
-          </div>
-        </header>
-
         {/* Page Content */}
         <div className="p-6">
           {children}

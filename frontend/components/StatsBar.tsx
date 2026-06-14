@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { getApiUrl } from '@/lib/api';
 
 interface Stats {
   total: number;
@@ -25,7 +26,7 @@ export default function StatsBar({ refreshTrigger = 0 }: StatsBarProps) {
     try {
       setLoading(true);
       setError('');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/stats`);
+      const response = await fetch(`${getApiUrl()}/api/stats`);
 
       if (!response.ok) throw new Error('Failed to fetch statistics');
 

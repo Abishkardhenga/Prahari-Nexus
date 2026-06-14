@@ -1,15 +1,16 @@
 'use client';
 
 import Link from 'next/link';
-import Image from 'next/image';
 import { useEffect, useState } from 'react';
+import { getApiUrl } from '@/lib/api';
+import DashboardLayout from '@/components/DashboardLayout';
 
 export default function HomePage() {
   const [stats, setStats] = useState({ total: 0, linked: 0, districts: 0 });
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/stats`)
+    fetch(`${getApiUrl()}/api/stats`)
       .then(res => res.json())
       .then(data => {
         setStats(data);
@@ -19,28 +20,8 @@ export default function HomePage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-50">
-      {/* Header */}
-      <div className="bg-white border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-6 py-6">
-          <div className="flex items-center gap-4">
-            <div className="w-16 h-16 bg-slate-100 border border-slate-300 flex items-center justify-center">
-              <Image src="/logo.png" alt="Nepal Police" width={48} height={48} className="object-contain" />
-            </div>
-            <div>
-              <h1 className="text-2xl font-bold text-slate-900">
-                Prahari Nexus
-              </h1>
-              <p className="text-sm text-slate-600">
-                Nepal Police Intelligence Analysis System
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-6 py-8">
+    <DashboardLayout>
+      <div>
         {/* Overview Text */}
         <div className="mb-8">
           <p className="text-slate-700 leading-relaxed">
@@ -200,13 +181,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Security Notice */}
-        <div className="bg-amber-50 border border-amber-200 p-4 text-center">
-          <p className="text-sm text-amber-900">
-            <span className="font-semibold">Restricted Access:</span> For Nepal Police officers and authorized government personnel only
-          </p>
-        </div>
       </div>
-    </div>
+    </DashboardLayout>
   );
 }

@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import ComplaintForm from '@/components/ComplaintForm';
+import DashboardLayout from '@/components/DashboardLayout';
 
 export default function SubmitPage() {
   const router = useRouter();
@@ -16,7 +17,8 @@ export default function SubmitPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <DashboardLayout>
+    <div className="bg-gray-50">
       <main className="max-w-[1200px] mx-auto px-6 py-8">
         {/* Page Header */}
         <div className="mb-6 pb-5 border-b-2 border-gray-200">
@@ -131,5 +133,6 @@ export default function SubmitPage() {
         </div>
       </main>
     </div>
+    </DashboardLayout>
   );
 }

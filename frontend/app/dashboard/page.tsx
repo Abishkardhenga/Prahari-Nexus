@@ -4,6 +4,8 @@ import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import StatsBar from '@/components/StatsBar';
 import ComplaintCard from '@/components/ComplaintCard';
+import { getApiUrl } from '@/lib/api';
+import DashboardLayout from '@/components/DashboardLayout';
 
 interface Entity {
   type: string;
@@ -37,7 +39,7 @@ export default function DashboardPage() {
     try {
       setLoading(true);
       setError('');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/complaints`);
+      const response = await fetch(`${getApiUrl()}/api/complaints`);
 
       if (!response.ok) throw new Error('Failed to fetch case records');
 
@@ -74,8 +76,8 @@ export default function DashboardPage() {
   });
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      <main className="max-w-[1400px] mx-auto px-6 py-8">
+    <DashboardLayout>
+      <div className="max-w-full">
         {/* Page Header */}
         <div className="mb-6 pb-5 border-b-2 border-gray-200 flex justify-between items-center">
           <div>
@@ -203,7 +205,7 @@ export default function DashboardPage() {
             </div>
           </>
         )}
-      </main>
-    </div>
+      </div>
+    </DashboardLayout>
   );
 }

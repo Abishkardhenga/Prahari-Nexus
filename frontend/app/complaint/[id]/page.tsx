@@ -4,6 +4,8 @@ import { useState, useEffect } from 'react';
 import { useRouter, useParams } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
+import { getApiUrl } from '@/lib/api';
+import DashboardLayout from '@/components/DashboardLayout';
 
 interface Entity {
   type: string;
@@ -46,7 +48,7 @@ export default function ComplaintDetailPage() {
       setLoading(true);
       setError('');
 
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/complaints/${complaintId}`);
+      const response = await fetch(`${getApiUrl()}/api/complaints/${complaintId}`);
 
       if (!response.ok) {
         throw new Error('Failed to fetch complaint details');
@@ -56,16 +58,18 @@ export default function ComplaintDetailPage() {
       setComplaint(data);
 
       if (data.extractedEntities.length > 0) {
-        const allResponse = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/complaints`);
+        const allResponse = await fetch(`${getApiUrl()}/api/complaints`);
         const allComplaints = await allResponse.json();
 
         const related = allComplaints
           .map((c: Complaint) => {
             if (c.id === complaintId) return null;
+            // Only show related cases from the SAME district
+            if (c.district !== data.district) return null;
 
             // Find shared entities between current complaint and this complaint
-            const sharedEntities = c.extractedEntities.filter(e1 =>
-              data.extractedEntities.some(e2 =>
+            const sharedEntities = c.extractedEntities.filter((e1: any) =>
+              data.extractedEntities.some((e2: any) =>
                 e1.type === e2.type && e1.value === e2.value
               )
             );
@@ -77,7 +81,7 @@ export default function ComplaintDetailPage() {
               sharedEntities
             };
           })
-          .filter((c): c is RelatedComplaint => c !== null)
+          .filter((c: any): c is RelatedComplaint => c !== null)
           .slice(0, 8);
 
         setRelatedComplaints(related);
@@ -113,39 +117,43 @@ export default function ComplaintDetailPage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-slate-50 flex items-center justify-center">
-        <div className="text-center">
-          <div className="w-8 h-8 border-2 border-slate-300 border-t-slate-600 rounded-full animate-spin mx-auto mb-4"></div>
-          <p className="text-slate-700">Loading case details...</p>
+      <DashboardLayout>
+        <div className="bg-slate-50 flex items-center justify-center py-20">
+          <div className="text-center">
+            <div className="w-8 h-8 border-2 border-slate-300 border-t-slate-600 rounded-full animate-spin mx-auto mb-4"></div>
+            <p className="text-slate-700">Loading case details...</p>
+          </div>
         </div>
-      </div>
+      </DashboardLayout>
     );
   }
 
   if (error || !complaint) {
     return (
-      <div className="min-h-screen bg-slate-50">
-        <main className="max-w-7xl mx-auto px-6 py-12">
-          <div className="bg-white border border-red-200 p-8 text-center">
-            <div className="w-16 h-16 bg-red-50 flex items-center justify-center mx-auto mb-4">
-              <svg className="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
+      <DashboardLayout>
+        <div className="bg-slate-50">
+          <main className="max-w-7xl mx-auto px-6 py-12">
+            <div className="bg-white border border-red-200 p-8 text-center">
+              <div className="w-16 h-16 bg-red-50 flex items-center justify-center mx-auto mb-4">
+                <svg className="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h2 className="text-xl font-semibold text-slate-900 mb-2">Case Not Found</h2>
+              <p className="text-slate-600 mb-6">{error || 'The requested case does not exist in the system'}</p>
+              <Link
+                href="/dashboard"
+                className="inline-flex items-center gap-2 px-6 py-2 bg-slate-900 text-white hover:bg-slate-800 transition-colors"
+              >
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                </svg>
+                Return to Dashboard
+              </Link>
             </div>
-            <h2 className="text-xl font-semibold text-slate-900 mb-2">Case Not Found</h2>
-            <p className="text-slate-600 mb-6">{error || 'The requested case does not exist in the system'}</p>
-            <Link
-              href="/dashboard"
-              className="inline-flex items-center gap-2 px-6 py-2 bg-slate-900 text-white hover:bg-slate-800 transition-colors"
-            >
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-              </svg>
-              Return to Dashboard
-            </Link>
-          </div>
-        </main>
-      </div>
+          </main>
+        </div>
+      </DashboardLayout>
     );
   }
 
@@ -156,9 +164,10 @@ export default function ComplaintDetailPage() {
   }, {} as Record<string, string[]>);
 
   return (
-    <div className="min-h-screen bg-slate-50">
-      {/* Header */}
-      <div className="bg-white border-b border-slate-200">
+    <DashboardLayout>
+      <div className="bg-slate-50">
+        {/* Header */}
+        <div className="bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-6 py-6">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-4">
@@ -423,6 +432,7 @@ export default function ComplaintDetailPage() {
           </div>
         </div>
       </main>
-    </div>
+      </div>
+    </DashboardLayout>
   );
 }

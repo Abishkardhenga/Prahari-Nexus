@@ -3,6 +3,8 @@
 import { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
+import { getApiUrl } from '@/lib/api';
+import DashboardLayout from '@/components/DashboardLayout';
 
 // Dynamically import enhanced map component (no SSR for Leaflet)
 const EnhancedNepalMap = dynamic(() => import('@/components/EnhancedNepalMap'), {
@@ -64,7 +66,7 @@ export default function HeatmapPage() {
 
   const fetchData = async () => {
     try {
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/complaints`);
+      const response = await fetch(`${getApiUrl()}/api/complaints`);
       const data = await response.json();
       setComplaints(data);
       processDistrictData(data);
@@ -154,7 +156,8 @@ export default function HeatmapPage() {
     : null;
 
   return (
-    <div className="min-h-screen bg-gray-900">
+    <DashboardLayout>
+    <div className="bg-gray-900">
       {/* Enhanced Top Bar */}
       <div className="bg-gradient-to-r from-gray-800 to-gray-900 border-b-2 border-gray-700">
         <div className="max-w-[1800px] mx-auto px-6 py-5">
@@ -533,5 +536,6 @@ export default function HeatmapPage() {
         </div>
       </main>
     </div>
+    </DashboardLayout>
   );
 }

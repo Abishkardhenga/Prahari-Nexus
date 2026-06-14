@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { getApiUrl } from '@/lib/api';
 
 const NEPAL_DISTRICTS = [
   'Kathmandu', 'Pokhara', 'Biratnagar', 'Chitwan', 'Lalitpur',
@@ -26,7 +27,7 @@ export default function ComplaintForm({ onSuccess }: ComplaintFormProps) {
     setSuccess(false);
 
     try {
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/complaints`, {
+      const response = await fetch(`${getApiUrl()}/api/complaints`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ title, description, district })

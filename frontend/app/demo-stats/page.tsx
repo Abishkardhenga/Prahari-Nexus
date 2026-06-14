@@ -2,6 +2,7 @@
 
 import StatsBar from '@/components/StatsBar';
 import { useState } from 'react';
+import { getApiUrl } from '@/lib/api';
 
 export default function StatsDemo() {
   const [refreshTrigger, setRefreshTrigger] = useState(0);
@@ -71,7 +72,7 @@ export default function StatsDemo() {
           <p className="text-sm text-blue-800">
             <strong>Note:</strong> Make sure the backend server is running at{' '}
             <code className="bg-blue-100 px-2 py-1 rounded">
-              {process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001'}
+              {getApiUrl()}
             </code>
             {' '}for live data.
           </p>

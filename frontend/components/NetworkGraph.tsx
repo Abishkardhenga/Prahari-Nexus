@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { getApiUrl } from '@/lib/api';
 
 interface Node {
   id: string;
@@ -27,13 +28,20 @@ interface GraphData {
   links: Link[];
 }
 
+interface NetworkStats {
+  totalCases: number;
+  connectedCases: number;
+  fraudNetworks: number;
+}
+
 interface NetworkGraphProps {
   width?: number;
   height?: number;
   onNodeClick?: (node: Node) => void;
+  onDataLoaded?: (stats: NetworkStats) => void;
 }
 
-export default function NetworkGraph({ width = 1000, height = 700, onNodeClick }: NetworkGraphProps) {
+export default function NetworkGraph({ width = 1000, height = 700, onNodeClick, onDataLoaded }: NetworkGraphProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [allData, setAllData] = useState<GraphData>({ nodes: [], links: [] });
   const [graphData, setGraphData] = useState<GraphData>({ nodes: [], links: [] });
@@ -77,27 +85,39 @@ export default function NetworkGraph({ width = 1000, height = 700, onNodeClick }
     try {
       setLoading(true);
       setError('');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/network`);
+      const response = await fetch(`${getApiUrl()}/api/network`);
 
       if (!response.ok) throw new Error('Failed to fetch network data');
 
       const data = await response.json();
 
-      // Calculate connections per node
-      const connectionCount: Record<string, number> = {};
+      // Calculate unique connections per node (count unique related cases, not links)
+      const connectionCount: Record<string, Set<string>> = {};
       data.links.forEach((link: Link) => {
         const sourceId = typeof link.source === 'string' ? link.source : link.source.id;
         const targetId = typeof link.target === 'string' ? link.target : link.target.id;
-        connectionCount[sourceId] = (connectionCount[sourceId] || 0) + 1;
-        connectionCount[targetId] = (connectionCount[targetId] || 0) + 1;
+
+        if (!connectionCount[sourceId]) connectionCount[sourceId] = new Set();
+        if (!connectionCount[targetId]) connectionCount[targetId] = new Set();
+
+        connectionCount[sourceId].add(targetId);
+        connectionCount[targetId].add(sourceId);
       });
 
       data.nodes.forEach((node: Node) => {
-        node.connections = connectionCount[node.id] || 0;
+        node.connections = connectionCount[node.id]?.size || 0;
         node.visible = true;
       });
 
       setAllData(data);
+
+      const connectedCases = data.nodes.filter((n: Node) => (n.connections || 0) > 0).length;
+      const fraudNetworks = data.nodes.filter((n: Node) => (n.connections || 0) >= 5).length;
+      onDataLoaded?.({
+        totalCases: data.nodes.length,
+        connectedCases,
+        fraudNetworks,
+      });
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to load network graph');
       console.error('Network fetch error:', err);
@@ -148,6 +168,24 @@ export default function NetworkGraph({ width = 1000, height = 700, onNodeClick }
       const sourceId = typeof link.source === 'string' ? link.source : link.source.id;
       const targetId = typeof link.target === 'string' ? link.target : link.target.id;
       return visibleIds.has(sourceId) && visibleIds.has(targetId);
+    });
+
+    // Recalculate connections based on filtered links only
+    const filteredConnectionCount: Record<string, Set<string>> = {};
+    filteredLinks.forEach(link => {
+      const sourceId = typeof link.source === 'string' ? link.source : link.source.id;
+      const targetId = typeof link.target === 'string' ? link.target : link.target.id;
+
+      if (!filteredConnectionCount[sourceId]) filteredConnectionCount[sourceId] = new Set();
+      if (!filteredConnectionCount[targetId]) filteredConnectionCount[targetId] = new Set();
+
+      filteredConnectionCount[sourceId].add(targetId);
+      filteredConnectionCount[targetId].add(sourceId);
+    });
+
+    // Update connection counts for filtered view
+    filtered.forEach(node => {
+      node.connections = filteredConnectionCount[node.id]?.size || 0;
     });
 
     setGraphData({ nodes: filtered, links: filteredLinks });
@@ -268,9 +306,10 @@ export default function NetworkGraph({ width = 1000, height = 700, onNodeClick }
 
   const getNodeRadius = (node: Node) => {
     const connections = node.connections || 0;
-    if (connections >= 5) return 32;
-    if (connections >= 3) return 26;
-    return 20;
+    // Larger sizes for easier visibility and clicking
+    if (connections >= 5) return 45;
+    if (connections >= 3) return 35;
+    return 28;
   };
 
   const getNodeColor = (node: Node) => {
@@ -375,14 +414,14 @@ export default function NetworkGraph({ width = 1000, height = 700, onNodeClick }
         ctx.fill();
 
         ctx.fillStyle = '#FFFFFF';
-        ctx.font = 'bold 10px sans-serif';
+        ctx.font = 'bold 12px sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(String(node.connections), badgeX, badgeY);
       }
 
       // Label
-      ctx.font = 'bold 11px sans-serif';
+      ctx.font = 'bold 13px sans-serif';
       ctx.fillStyle = '#1F2937';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'top';
@@ -505,7 +544,22 @@ export default function NetworkGraph({ width = 1000, height = 700, onNodeClick }
     }
   };
 
-  const handleMouseUp = () => {
+  const handleMouseUp = (e: React.MouseEvent<HTMLCanvasElement>) => {
+    const rect = canvasRef.current?.getBoundingClientRect();
+    if (!rect) return;
+
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    // If we weren't dragging (just clicked), navigate to complaint detail
+    if (!isDragging && draggedNode === null) {
+      const node = getNodeAtPosition(x, y);
+      if (node && onNodeClick) {
+        onNodeClick(node);
+      }
+    }
+
+    // Reset drag state
     if (draggedNode) {
       draggedNode.fx = null;
       draggedNode.fy = null;
@@ -690,35 +744,6 @@ export default function NetworkGraph({ width = 1000, height = 700, onNodeClick }
         onMouseLeave={handleMouseUp}
         onClick={handleClick}
       />
-
-      {/* Legend */}
-      <div className="absolute bottom-4 left-4 bg-white border border-slate-300 shadow-md px-4 py-3 z-10">
-        <h4 className="text-sm font-semibold text-slate-900 mb-2">Priority</h4>
-        <div className="space-y-2 text-xs">
-          <div className="flex items-center gap-2">
-            <div className="w-5 h-5 bg-blue-500 rounded-full border-2 border-white"></div>
-            <span className="text-slate-700">Low (1-2)</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <div className="w-5 h-5 bg-orange-500 rounded-full border-2 border-white"></div>
-            <span className="text-slate-700">Medium (3-4)</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <div className="w-5 h-5 bg-red-600 rounded-full border-2 border-white"></div>
-            <span className="text-slate-700 font-semibold">High (5+)</span>
-          </div>
-        </div>
-      </div>
-
-      {/* Instructions */}
-      <div className="absolute bottom-4 right-4 bg-blue-50 border border-blue-200 shadow-md px-4 py-3 z-10 max-w-xs">
-        <h4 className="text-sm font-semibold text-blue-900 mb-2">Quick Guide</h4>
-        <ul className="space-y-1 text-xs text-blue-800">
-          <li>• <strong>Click</strong> case to view details</li>
-          <li>• <strong>Drag</strong> to organize manually</li>
-          <li>• <strong>Filter</strong> to find specific cases</li>
-        </ul>
-      </div>
     </div>
   );
 }

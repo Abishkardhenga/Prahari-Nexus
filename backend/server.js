@@ -3,6 +3,7 @@ const fs = require('fs').promises;
 const cors = require('cors');
 const ai = require('./services/ai');
 const neo4j = require('./services/neo4j');
+const { login, verifyToken } = require('./middleware/auth');
 require('dotenv').config();
 
 const app = express();
@@ -11,6 +12,31 @@ app.use(cors());
 
 app.get('/health', (req, res) => {
   res.json({ status: 'ok', message: 'Prahari Nexus Backend Running' });
+});
+
+// Login endpoint
+app.post('/api/auth/login', (req, res) => {
+  const { username, password } = req.body;
+
+  if (!username || !password) {
+    return res.status(400).json({ error: 'Username and password required' });
+  }
+
+  const result = login(username, password);
+
+  if (!result.success) {
+    return res.status(401).json({ error: result.message });
+  }
+
+  res.json({
+    token: result.token,
+    user: result.user
+  });
+});
+
+// Verify token endpoint
+app.get('/api/auth/verify', verifyToken, (req, res) => {
+  res.json({ valid: true, user: req.user });
 });
 
 // POST /api/complaints - Submit + extract + link
